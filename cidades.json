@@ -1,0 +1,19 @@
+{
+  "versao": 1,
+  "simulacao": true,
+  "aviso_simulacao": "SIMULAÇÃO: preços e lojas de Três Lagoas/MS. Não são ofertas de Andradina/SP.",
+  "cidades": [
+    {
+      "id": "CID-ANDRADINA-SP",
+      "nome": "Andradina (teste)",
+      "uf": "SP",
+      "ativa": true,
+      "catalogo_publicado": true,
+      "marca": {
+        "destaque": "AndraMai",
+        "enfeite": "$",
+        "assinatura": "Panfletos 3L · TESTE"
+      }
+    }
+  ]
+}
