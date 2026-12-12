@@ -1,0 +1,33 @@
+{
+  "tipo": "MANIFESTO_CATALOGO_PANFLETOS3L",
+  "versao": "1.0",
+  "ambiente_id": "CID-ANDRADINA-SP",
+  "cidade": "Andradina (teste)",
+  "uf": "SP",
+  "gerado_em": "2026-12-10T18:25:39.095Z",
+  "regra_de_uniao": {
+    "chave": "id + loja + condicao_chave + validade",
+    "prioridade": "ofertas_ativas.json; ofertas_normalizadas prevalece para múltiplas modalidades"
+  },
+  "arquivos": {
+    "catalogo_base": {
+      "caminho": "catalogo_base.json",
+      "sha256": "14d3a0a2d7f3ee0e7c457c5af6487824b1eaafd161ae5c615923b0b891946514",
+      "tamanho_bytes": 4183065,
+      "produtos": 4524,
+      "ofertas": 6178,
+      "inclui_ofertas_ativas": false
+    },
+    "ofertas_ativas": {
+      "caminho": "ofertas_ativas.json",
+      "sha256": "e478a989a76a408beba9eb01ad3474359dd6ff33ec4abf75eeffa93d9d2f95c0",
+      "tamanho_bytes": 3081824,
+      "produtos": 1322,
+      "ofertas": 2030,
+      "ofertas_normalizadas": 2030
+    }
+  },
+  "simulacao": true,
+  "aviso_simulacao": "SIMULAÇÃO: preços e lojas de Três Lagoas/MS. Não são ofertas de Andradina/SP.",
+  "origem_commit": "fe1d2092a6d87c956deb772f94da29f6aec4ee42"
+}
