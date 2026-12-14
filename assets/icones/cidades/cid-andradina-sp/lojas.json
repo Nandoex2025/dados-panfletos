@@ -1,0 +1,26 @@
+{
+  "versao": 1,
+  "id_cidade": "CID-ANDRADINA-SP",
+  "lojas": [
+    {
+      "chave": "amigao",
+      "nome": "Amigão"
+    },
+    {
+      "chave": "bigmart",
+      "nome": "Bigmart"
+    },
+    {
+      "chave": "emporio-redepas",
+      "nome": "Empório RedePas"
+    },
+    {
+      "chave": "proenca",
+      "nome": "Proença"
+    },
+    {
+      "chave": "swift",
+      "nome": "Swift"
+    }
+  ]
+}

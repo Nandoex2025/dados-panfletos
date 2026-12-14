@@ -1,0 +1,142 @@
+{
+  "versao": 1,
+  "id_cidade": "CID-TRES-LAGOAS-MS",
+  "lojas": [
+    {
+      "chave": "amigao",
+      "nome": "Amigão"
+    },
+    {
+      "chave": "amsterdam-conveniencia",
+      "nome": "Amsterdam Conveniência"
+    },
+    {
+      "chave": "atacadao",
+      "nome": "Atacadão"
+    },
+    {
+      "chave": "bigmart",
+      "nome": "Bigmart"
+    },
+    {
+      "chave": "bom-vizinho",
+      "nome": "Bom Vizinho"
+    },
+    {
+      "chave": "corujao-conv",
+      "nome": "Corujão Conv."
+    },
+    {
+      "chave": "d-casa",
+      "nome": "D'Casa"
+    },
+    {
+      "chave": "dom-pedro-emporio-conveniencia",
+      "nome": "Dom Pedro Empório & Conveniência"
+    },
+    {
+      "chave": "dubai-conv",
+      "nome": "Dubai Conv."
+    },
+    {
+      "chave": "emporio-dular",
+      "nome": "Empório Dular"
+    },
+    {
+      "chave": "leao-galeria-da-carne",
+      "nome": "Leão Galeria da Carne"
+    },
+    {
+      "chave": "lopes-frios",
+      "nome": "Lopes Frios"
+    },
+    {
+      "chave": "ma-frios",
+      "nome": "MA Frios"
+    },
+    {
+      "chave": "mana",
+      "nome": "Maná"
+    },
+    {
+      "chave": "max-supermercado",
+      "nome": "Max Supermercado"
+    },
+    {
+      "chave": "mega-real",
+      "nome": "Mega Real"
+    },
+    {
+      "chave": "mercado-alvorada",
+      "nome": "Mercado Alvorada"
+    },
+    {
+      "chave": "mercado-camargo",
+      "nome": "Mercado Camargo"
+    },
+    {
+      "chave": "mercado-ideal",
+      "nome": "Mercado Ideal"
+    },
+    {
+      "chave": "mercado-jordao",
+      "nome": "Mercado Jordão"
+    },
+    {
+      "chave": "mt-mercado",
+      "nome": "MT Mercado"
+    },
+    {
+      "chave": "norberto-santos",
+      "nome": "Norberto Santos"
+    },
+    {
+      "chave": "nova-estrela",
+      "nome": "Nova Estrela"
+    },
+    {
+      "chave": "ponto-da-brasa",
+      "nome": "Ponto da Brasa"
+    },
+    {
+      "chave": "ponto-do-espeto",
+      "nome": "Ponto do Espeto"
+    },
+    {
+      "chave": "proenca",
+      "nome": "Proença"
+    },
+    {
+      "chave": "quero-quero",
+      "nome": "Quero-Quero"
+    },
+    {
+      "chave": "rd-variedades",
+      "nome": "RD Variedades"
+    },
+    {
+      "chave": "sertao",
+      "nome": "Sertão"
+    },
+    {
+      "chave": "supermercado-novo-dia",
+      "nome": "Supermercado Novo Dia"
+    },
+    {
+      "chave": "ta-barato",
+      "nome": "Tá Barato"
+    },
+    {
+      "chave": "thome",
+      "nome": "Thomé"
+    },
+    {
+      "chave": "todimo",
+      "nome": "Todimo"
+    },
+    {
+      "chave": "tom-supermercado",
+      "nome": "TOM Supermercado"
+    }
+  ]
+}

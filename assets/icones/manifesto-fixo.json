@@ -1,0 +1,113 @@
+{
+  "versao": 2,
+  "lojas": {
+    "amigao": {
+      "arquivo": "assets/icones/lojas/amigao.png",
+      "sha256": "39eb12678510868d06860ab18a22229ed91c3208d9323e53ebd140496363a242",
+      "bytes": 51560
+    },
+    "bigmart": {
+      "arquivo": "assets/icones/lojas/bigmart.png",
+      "sha256": "c891056c31100da78309905aa09c65620884b53ffec0e5032be9683dea756acc",
+      "bytes": 40934
+    },
+    "ma-frios": {
+      "arquivo": "assets/icones/lojas/ma-frios.png",
+      "sha256": "69c5c0f189c61e568ee1023d1873ec7571542b5b46682b1a383e094330f4f007",
+      "bytes": 82230
+    },
+    "proenca": {
+      "arquivo": "assets/icones/lojas/proenca.png",
+      "sha256": "2565faf192c92097de1d1867234164b76df555f2d4610d87a089dbbf062e2a17",
+      "bytes": 138423
+    },
+    "swift": {
+      "arquivo": "assets/icones/lojas/swift.png",
+      "sha256": "bd7484d0dbcafd004615ad280fcde7224c5e95b5d58349a042fc57f68f7b1ab7",
+      "bytes": 9467
+    }
+  },
+  "categorias": {
+    "aves": {
+      "arquivo": "assets/icones/categorias/aves.png",
+      "sha256": "d195132216face0564e0f7eb9f4764f31a7025d8a1dc72fe5d25bfbb1ad5edfc",
+      "bytes": 3743
+    },
+    "acougue": {
+      "arquivo": "assets/icones/categorias/acougue.png",
+      "sha256": "59782fef206dfb33d03d6073a958b29dbe1c41545746aeb6779b9a38db3491d6",
+      "bytes": 4675
+    },
+    "bazar": {
+      "arquivo": "assets/icones/categorias/bazar.png",
+      "sha256": "e1c9d7d6abdbb561056a8f9132ff0f4d45d66950b8ec23fbdd9731489f9edb0f",
+      "bytes": 3964
+    },
+    "bebidas": {
+      "arquivo": "assets/icones/categorias/bebidas.png",
+      "sha256": "cce69665748726f4a9a2b78945a87d997778d3e5884cc5e7db216f312e4b719e",
+      "bytes": 3518
+    },
+    "bebe": {
+      "arquivo": "assets/icones/categorias/bebe.png",
+      "sha256": "d2ef9e3613f6d5aaebcbc438b248cdf2ab3304cb8e9bfbbcf1326fcad1bab23f",
+      "bytes": 3263
+    },
+    "congelados": {
+      "arquivo": "assets/icones/categorias/congelados.png",
+      "sha256": "58f54ac5a843812224c0c807a6ac67a6811fc3a87f6ca1b16ef53e32ce59cf03",
+      "bytes": 4308
+    },
+    "ferramentas": {
+      "arquivo": "assets/icones/categorias/ferramentas.png",
+      "sha256": "601c460cd5469b4f6a7bac72a3cb5e8ff0c9032cbf9b1ee8a6eadfeeb406628f",
+      "bytes": 4147
+    },
+    "frios-e-laticinios": {
+      "arquivo": "assets/icones/categorias/frios-e-laticinios.png",
+      "sha256": "b9d89534e3693df974ea69228183161eaa661b87687485741decf8351e9edd87",
+      "bytes": 3168
+    },
+    "higiene-pessoal": {
+      "arquivo": "assets/icones/categorias/higiene-pessoal.png",
+      "sha256": "ceb5b95e84cf291ca78e19e3fac1ae0b6ec1b224090c894738aa2b4452bf0180",
+      "bytes": 3936
+    },
+    "hortifruti": {
+      "arquivo": "assets/icones/categorias/hortifruti.png",
+      "sha256": "db0ccc3b062556d8d267fb8cdd67f724a87b7b6ca62f0128402839d211bd1052",
+      "bytes": 4304
+    },
+    "limpeza": {
+      "arquivo": "assets/icones/categorias/limpeza.png",
+      "sha256": "05037d2eaf52b696310ae0ef2bd8248deaf75117eef9628f5aa39694dd686252",
+      "bytes": 3212
+    },
+    "materiais-de-construcao": {
+      "arquivo": "assets/icones/categorias/materiais-de-construcao.png",
+      "sha256": "86d6aca29ad26f007197feee1bb782121d70cad3529468e5416ce1555544188c",
+      "bytes": 2871
+    },
+    "mercearia": {
+      "arquivo": "assets/icones/categorias/mercearia.png",
+      "sha256": "75d974c55065dd44c071dac02e7a6d3c0959c9a2361cffe320e94e4164fd3cd8",
+      "bytes": 3954
+    },
+    "outros": {
+      "arquivo": "assets/icones/categorias/outros.png",
+      "sha256": "8bb6c1062d6d753e8d09763ed7f6e072a81c506e4864b4d19eeaa85469c0035f",
+      "bytes": 3596
+    },
+    "padaria": {
+      "arquivo": "assets/icones/categorias/padaria.png",
+      "sha256": "b3c20102131d3246584eadd6bcd1676b573be6c1637f39d59bbd35d6f97efc16",
+      "bytes": 4047
+    },
+    "pescados": {
+      "arquivo": "assets/icones/categorias/pescados.png",
+      "sha256": "106a5951d6091edd3dafb080099a0c0897531dde33d883fb4f649c6f57f0e951",
+      "bytes": 3742
+    }
+  },
+  "lojas_por_cidade": {}
+}
