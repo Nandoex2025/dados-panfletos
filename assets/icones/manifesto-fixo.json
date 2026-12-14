@@ -132,6 +132,11 @@
       "arquivo": "assets/icones/categorias/frios.png",
       "sha256": "b9d89534e3693df974ea69228183161eaa661b87687485741decf8351e9edd87",
       "bytes": 3168
+    },
+    "farmacia": {
+      "arquivo": "assets/icones/categorias/farmacia.png",
+      "sha256": "0a57cf5602e3563dd892c8ae041099804f2c7ba72f9f99fa022b6fce0355ec3c",
+      "bytes": 12750
     }
   },
   "lojas_por_cidade": {
