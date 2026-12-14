@@ -79,6 +79,21 @@
       "arquivo": "assets/icones/categorias/pescados--106a5951d609.png",
       "sha256": "106a5951d6091edd3dafb080099a0c0897531dde33d883fb4f649c6f57f0e951",
       "bytes": 3742
+    },
+    "pet": {
+      "arquivo": "assets/icones/categorias/pet--965d578e3013.png",
+      "sha256": "965d578e301386e56224cf34a1e6c10dd938240d3bacb20ab5dfe86dd1434e14",
+      "bytes": 4294
+    },
+    "utilidades": {
+      "arquivo": "assets/icones/categorias/utilidades--9479bc99c61c.png",
+      "sha256": "9479bc99c61c0524ae9e18e273496b5d457b31522d761fcc83bb8a479d05d910",
+      "bytes": 3273
+    },
+    "variedades": {
+      "arquivo": "assets/icones/categorias/variedades--c30d375cf1f2.png",
+      "sha256": "c30d375cf1f2c1d391b37af2b242fa60d7c2f5b698080d5611be3df8d38cc59a",
+      "bytes": 2977
     }
   },
   "lojas": {
@@ -108,5 +123,76 @@
       "arquivo": "assets/icones/lojas/swift--bd7484d0dbca.png"
     }
   },
-  "versao": 1
+  "versao": 1,
+  "lojas_por_cidade": {
+    "CID-ANDRADINA-SP": {
+      "amigao": {
+        "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/amigao--d507e81f4816.png",
+        "sha256": "d507e81f4816bea30f6442925fed55de2b6bc3a3c7abcab10ff51c58bd86e320",
+        "bytes": 55573
+      },
+      "bigmart": {
+        "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/bigmart--68c75ee9fbad.png",
+        "sha256": "68c75ee9fbad936edea1041faf627d2b0491c62ace0fb2e0b4bc4756b618b870",
+        "bytes": 27018
+      },
+      "proenca": {
+        "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/proenca--a01a2c70f5dc.png",
+        "sha256": "a01a2c70f5dc8b18ce0c3cbf44fbbf16354fe06820f3d43f98f617aa81a89a5a",
+        "bytes": 31961
+      },
+      "emporio-redepas": {
+        "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/emporio-redepas--0794b62e7677.png",
+        "sha256": "0794b62e7677be9c5bf56aac42e630b7e33b4305c23407610b6f29b676f473a6",
+        "bytes": 50914
+      }
+    },
+    "CID-TRES-LAGOAS-MS": {
+      "amigao": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/amigao--c390f6ab73d7.png",
+        "sha256": "c390f6ab73d7bf3c3ed8ce8c511fc701cbec5954d49586d7ca7888dab31284d8",
+        "bytes": 99362
+      },
+      "proenca": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/proenca--4cdc45df7b6c.png",
+        "sha256": "4cdc45df7b6c81c263a9a91f4defeccd64cd7888fe73e9d2ca882222f4732c88",
+        "bytes": 59591
+      },
+      "bigmart": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/bigmart--e39c228b378b.png",
+        "sha256": "e39c228b378b67a3a242ca70dfc020a14bf103fb5cf5941ab2d90a44750266f8",
+        "bytes": 5156
+      },
+      "mana": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/mana--cfd952147369.png",
+        "sha256": "cfd95214736937ae99f1ad819ef5fa952ce4c9e8f4fb8b81a512285857ccd75b",
+        "bytes": 7422
+      },
+      "leao-galeria-da-carne": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/leao-galeria-da-carne--acbfe30c1b56.png",
+        "sha256": "acbfe30c1b5649124c9860aa1cf0a04afef87f442a550baa001999023fb9a9d9",
+        "bytes": 6331
+      },
+      "d-casa": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/d-casa--5a5187d39a2e.png",
+        "sha256": "5a5187d39a2e2c55f3e22fb49c96da3ca4c177fbea4259c332e42973b51286ee",
+        "bytes": 26922
+      },
+      "thome": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/thome--601f63fa9476.png",
+        "sha256": "601f63fa947618dd5687533b5ad7119d4d2416543ae8a88cfb88c1e7a7995336",
+        "bytes": 3945
+      },
+      "nova-estrela": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/nova-estrela--1d15ab2fafbd.png",
+        "sha256": "1d15ab2fafbdd1f5c5975bde98f954496a5ba165457ae22886699d1c92b8b520",
+        "bytes": 7474
+      },
+      "atacadao": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/atacadao--0650fedb38d1.png",
+        "sha256": "0650fedb38d122f16f8f31b3e42481679bf4bcb11854f3e2919a598fbfa81dbb",
+        "bytes": 10272
+      }
+    }
+  }
 }
