@@ -1,0 +1,42 @@
+{
+  "categorias": {
+    "higiene-pessoal": {
+      "bytes": 15513,
+      "sha256": "fa0b4f847c551fcedbecfa5ed5b8e5420042c29253debdd8b5378e9aba09a0a1",
+      "arquivo": "assets/icones/categorias/higiene-pessoal--fa0b4f847c55.png"
+    },
+    "hortifruti": {
+      "bytes": 9539,
+      "sha256": "da65f9099f96bf068b6c98679a1759a9a9b236358737f5711dca33fbafb9f56e",
+      "arquivo": "assets/icones/categorias/hortifruti--da65f9099f96.png"
+    }
+  },
+  "lojas": {
+    "amigao": {
+      "bytes": 51560,
+      "sha256": "39eb12678510868d06860ab18a22229ed91c3208d9323e53ebd140496363a242",
+      "arquivo": "assets/icones/lojas/amigao--39eb12678510.png"
+    },
+    "bigmart": {
+      "bytes": 40934,
+      "sha256": "c891056c31100da78309905aa09c65620884b53ffec0e5032be9683dea756acc",
+      "arquivo": "assets/icones/lojas/bigmart--c891056c3110.png"
+    },
+    "ma-frios": {
+      "bytes": 82230,
+      "sha256": "69c5c0f189c61e568ee1023d1873ec7571542b5b46682b1a383e094330f4f007",
+      "arquivo": "assets/icones/lojas/ma-frios--69c5c0f189c6.png"
+    },
+    "proenca": {
+      "bytes": 138423,
+      "sha256": "2565faf192c92097de1d1867234164b76df555f2d4610d87a089dbbf062e2a17",
+      "arquivo": "assets/icones/lojas/proenca--2565faf192c9.png"
+    },
+    "swift": {
+      "bytes": 9467,
+      "sha256": "bd7484d0dbcafd004615ad280fcde7224c5e95b5d58349a042fc57f68f7b1ab7",
+      "arquivo": "assets/icones/lojas/swift--bd7484d0dbca.png"
+    }
+  },
+  "versao": 1
+}
