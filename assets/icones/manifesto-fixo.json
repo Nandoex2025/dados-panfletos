@@ -145,6 +145,11 @@
         "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/emporio-redepas.png",
         "sha256": "0794b62e7677be9c5bf56aac42e630b7e33b4305c23407610b6f29b676f473a6",
         "bytes": 50914
+      },
+      "swift": {
+        "arquivo": "assets/icones/cidades/cid-andradina-sp/lojas/swift.png",
+        "sha256": "1303b06480eff8b6e92b6f030c392a50568d000bd6d6b3a5abb62e462f0a1efd",
+        "bytes": 3380
       }
     },
     "CID-TRES-LAGOAS-MS": {
@@ -192,6 +197,101 @@
         "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/atacadao.png",
         "sha256": "0650fedb38d122f16f8f31b3e42481679bf4bcb11854f3e2919a598fbfa81dbb",
         "bytes": 10272
+      },
+      "ma-frios": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/ma-frios.png",
+        "sha256": "495a20fc5f1a8d38b783d860606895a772ef6719f2db9d7913ef2ab32a9388e3",
+        "bytes": 13634
+      },
+      "bom-vizinho": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/bom-vizinho.png",
+        "sha256": "d0661293eee0bac0a129dcdeecb01f680319360b5c7c7e91f20a33c49b85de04",
+        "bytes": 12230
+      },
+      "ponto-do-espeto": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/ponto-do-espeto.png",
+        "sha256": "09b006076af8e0cf26c873abbae21b0755abed705545b5aa96cce86549474ecd",
+        "bytes": 17299
+      },
+      "dom-pedro-emporio-conveniencia": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/dom-pedro-emporio-conveniencia.png",
+        "sha256": "efb967100487cef60da9e6c890e9d9a4a2660e7c2f25c14a6c573f281ba58908",
+        "bytes": 8496
+      },
+      "sertao": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/sertao.png",
+        "sha256": "169dd3dacf36d6d5131413d3dc38d22096d6c7cbda0a039647d73d07b035c811",
+        "bytes": 3100
+      },
+      "quero-quero": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/quero-quero.png",
+        "sha256": "f1f5f769741e2e7e5c68ed73df68c3040473e59706539c64b636d5a4dd683d2b",
+        "bytes": 8524
+      },
+      "mercado-jordao": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/mercado-jordao.png",
+        "sha256": "2ae86c4591d6c5ab1b8d37f0885e5500451670a5d5a68db3bd4be1d133f20686",
+        "bytes": 17367
+      },
+      "corujao-conv": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/corujao-conv.png",
+        "sha256": "ab540e19ca8997bd779931ac8e097c397dc738670d3f12385d3f083b5743056e",
+        "bytes": 8196
+      },
+      "lopes-frios": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/lopes-frios.png",
+        "sha256": "db1d3c3f6680a39f5f0cfa7229a3e6b8d9fd1bb880a98263735dba0b4c185771",
+        "bytes": 19233
+      },
+      "amsterdam-conveniencia": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/amsterdam-conveniencia.png",
+        "sha256": "066ad61b3876f41602c1eae3ee7b8656b4ba36b4e85dae058f2a5ff5d413480e",
+        "bytes": 23356
+      },
+      "emporio-dular": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/emporio-dular.png",
+        "sha256": "ca96ec528d3111e1daa6c9f2e357ad3e4ab3f553196338674cfd42169be2a1eb",
+        "bytes": 5014
+      },
+      "mercado-camargo": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/mercado-camargo.png",
+        "sha256": "43a5b50415b475e026f44f2422f82b4e4b7d01f6a02cf2c7a47488752b5a68cd",
+        "bytes": 5607
+      },
+      "supermercado-novo-dia": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/supermercado-novo-dia.png",
+        "sha256": "95d7ce0a56bae7636b162699982920fbf52c4cbfb7e097bd8408f5e0464cc0a5",
+        "bytes": 19051
+      },
+      "mercado-ideal": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/mercado-ideal.png",
+        "sha256": "79a8527a169386e658ed85f015260b7108020eda545e26d1ab2b5e2b0358c1a0",
+        "bytes": 16517
+      },
+      "max-supermercado": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/max-supermercado.png",
+        "sha256": "2a83d5c0aed66b5a8568dba2527f63a5b2476deae62efcdbc7ff1482c855044f",
+        "bytes": 12625
+      },
+      "todimo": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/todimo.png",
+        "sha256": "da4f5dfda426dc32eb73e4937c9032912dc8c54e6b7e2053cd72b4fe13201fcd",
+        "bytes": 2821
+      },
+      "dubai-conv": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/dubai-conv.png",
+        "sha256": "3009bd72edb6d1fccb5df838cc0eecf300061b669153e6c9d006e40cf5a61f80",
+        "bytes": 14496
+      },
+      "ta-barato": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/ta-barato.png",
+        "sha256": "e4ab2531c303bc09b6dbae6c28bdbcf759b9393be56d74ce8700773eb0117086",
+        "bytes": 28125
+      },
+      "mt-mercado": {
+        "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/mt-mercado.png",
+        "sha256": "7d5993d2531b6b556140ef688d2da1af1b250b07be842c999bf8371d4322e284",
+        "bytes": 6170
       }
     }
   }
