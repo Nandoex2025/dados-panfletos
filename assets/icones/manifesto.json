@@ -94,6 +94,16 @@
       "arquivo": "assets/icones/categorias/variedades--c30d375cf1f2.png",
       "sha256": "c30d375cf1f2c1d391b37af2b242fa60d7c2f5b698080d5611be3df8d38cc59a",
       "bytes": 2977
+    },
+    "alimentos": {
+      "arquivo": "assets/icones/categorias/alimentos--75d974c55065.png",
+      "sha256": "75d974c55065dd44c071dac02e7a6d3c0959c9a2361cffe320e94e4164fd3cd8",
+      "bytes": 3954
+    },
+    "frios": {
+      "arquivo": "assets/icones/categorias/frios--b9d89534e369.png",
+      "sha256": "b9d89534e3693df974ea69228183161eaa661b87687485741decf8351e9edd87",
+      "bytes": 3168
     }
   },
   "lojas": {
