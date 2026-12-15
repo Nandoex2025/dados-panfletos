@@ -1,0 +1,52 @@
+name: Publicar catálogos gratuitos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/catalogo-gratuito.yml
+      - cidades.json
+      - manifesto_catalogo.json
+      - 'cidades/**/manifesto_catalogo.json'
+  schedule:
+    - cron: '17 4,9,14,19,23 * * 6'
+    - cron: '17 1,2 * * 0'
+permissions: {}
+concurrency:
+  group: catalogo-gratuito-main
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: github.repository == 'Nandoex2025/dados-panfletos' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Publicar somente catálogos em semanal
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' 07284450484b1ead98c4acc6e1d6991c1ba8cb4634a07373521e6d4c71b5f559 publicar_sabado.py | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          base=$(git rev-parse HEAD)
+          publicar() {
+            python3 publicar_sabado.py --repo . --ref HEAD --aplicar "$1"
+            if [[ -d semanal ]]; then
+              git add -- semanal/
+              if ! git diff --cached --quiet; then
+                git commit -m "$2"
+              fi
+            fi
+          }
+          publicar --apenas-hoje 'Atualiza a edição gratuita de sábado'
+          publicar --estreias 'Publica a primeira edição das cidades novas'
+          if [[ $(git rev-parse HEAD) != "$base" ]]; then
+            git diff --name-only -z "$base" HEAD | python3 -c 'import re, sys; paths = sys.stdin.buffer.read().split(bytes(1))[:-1]; assert paths and all(re.fullmatch(rb"semanal/cid-[a-z0-9-]+/(manifesto_catalogo|catalogo_base|ofertas_ativas)[.]json", p) for p in paths), "Mudança fora da pasta autorizada"'
+            git push origin HEAD:refs/heads/main
+          fi
