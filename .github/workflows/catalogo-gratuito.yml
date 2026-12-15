@@ -1,10 +1,23 @@
 name: Publicar catálogos gratuitos
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: 'Automático ou publicar uma edição específica para todos'
+        type: choice
+        options: [automatico, previa_todos, publicar_todos]
+        default: automatico
+      cidade:
+        description: 'ID exato da cidade (obrigatório para edição extra)'
+        type: string
+      commit_catalogo:
+        description: 'SHA completo do catálogo conferido (obrigatório para edição extra)'
+        type: string
   push:
     branches: [main]
     paths:
       - .github/workflows/catalogo-gratuito.yml
+      - publicar_sabado_rev87.py
       - cidades.json
       - manifesto_catalogo.json
       - 'cidades/**/manifesto_catalogo.json'
@@ -29,23 +42,43 @@ jobs:
           fetch-depth: 0
       - name: Publicar somente catálogos em semanal
         shell: bash
+        env:
+          MODO: ${{ inputs.modo || 'automatico' }}
+          CIDADE: ${{ inputs.cidade }}
+          COMMIT_CATALOGO: ${{ inputs.commit_catalogo }}
         run: |
           set -euo pipefail
-          printf '%s  %s\n' 07284450484b1ead98c4acc6e1d6991c1ba8cb4634a07373521e6d4c71b5f559 publicar_sabado.py | sha256sum -c -
+          printf '%s  %s\n' 85da4fe1152c1b121d9ec3d603420ece7eafe87a01272544eeb332429fe4632c publicar_sabado_rev87.py | sha256sum -c -
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           base=$(git rev-parse HEAD)
           publicar() {
-            python3 publicar_sabado.py --repo . --ref HEAD --aplicar "$1"
+            mensagem=$1
+            shift
+            python3 publicar_sabado_rev87.py --repo . --ref HEAD --aplicar "$@"
             if [[ -d semanal ]]; then
               git add -- semanal/
               if ! git diff --cached --quiet; then
-                git commit -m "$2"
+                git commit -m "$mensagem"
               fi
             fi
           }
-          publicar --apenas-hoje 'Atualiza a edição gratuita de sábado'
-          publicar --estreias 'Publica a primeira edição das cidades novas'
+          case "$MODO" in
+            automatico)
+              publicar 'Atualiza a edição gratuita de sábado' --apenas-hoje
+              publicar 'Atualiza a estreia das cidades novas' --estreias
+              ;;
+            previa_todos|publicar_todos)
+              [[ "$CIDADE" =~ ^CID-[A-Z0-9]+(-[A-Z0-9]+)*-[A-Z]{2}$ ]]
+              [[ "$COMMIT_CATALOGO" =~ ^([a-f0-9]{40}|[a-f0-9]{64})$ ]]
+              if [[ "$MODO" == previa_todos ]]; then
+                python3 publicar_sabado_rev87.py --repo . --ref HEAD --cidade "$CIDADE" --todos "$COMMIT_CATALOGO"
+              else
+                publicar "Libera catálogo para todos: $CIDADE" --cidade "$CIDADE" --todos "$COMMIT_CATALOGO"
+              fi
+              ;;
+            *) exit 2 ;;
+          esac
           if [[ $(git rev-parse HEAD) != "$base" ]]; then
             git diff --name-only -z "$base" HEAD | python3 -c 'import re, sys; paths = sys.stdin.buffer.read().split(bytes(1))[:-1]; assert paths and all(re.fullmatch(rb"semanal/cid-[a-z0-9-]+/(manifesto_catalogo|catalogo_base|ofertas_ativas)[.]json", p) for p in paths), "Mudança fora da pasta autorizada"'
             git push origin HEAD:refs/heads/main
