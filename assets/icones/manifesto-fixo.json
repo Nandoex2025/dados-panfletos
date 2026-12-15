@@ -3,23 +3,23 @@
   "lojas": {
     "amigao": {
       "arquivo": "assets/icones/lojas/amigao.png",
-      "sha256": "39eb12678510868d06860ab18a22229ed91c3208d9323e53ebd140496363a242",
-      "bytes": 51560
+      "sha256": "73282e13755e8019704717d8c5d83e230ab2df0bf873fdcc6b2f830595d6fd4d",
+      "bytes": 41100
     },
     "bigmart": {
       "arquivo": "assets/icones/lojas/bigmart.png",
-      "sha256": "c891056c31100da78309905aa09c65620884b53ffec0e5032be9683dea756acc",
-      "bytes": 40934
+      "sha256": "7ac1ae24dbc22c0c9324f8c7451ebc4fce82875f150865f9114cf17a89cbb4ae",
+      "bytes": 34416
     },
     "ma-frios": {
       "arquivo": "assets/icones/lojas/ma-frios.png",
-      "sha256": "69c5c0f189c61e568ee1023d1873ec7571542b5b46682b1a383e094330f4f007",
-      "bytes": 82230
+      "sha256": "cfa693fe1c91e83ede692fb952228fde891c5f527c630fd83da608ff83c784a9",
+      "bytes": 57598
     },
     "proenca": {
       "arquivo": "assets/icones/lojas/proenca.png",
-      "sha256": "2565faf192c92097de1d1867234164b76df555f2d4610d87a089dbbf062e2a17",
-      "bytes": 138423
+      "sha256": "618b71c9943ecbcd6773d0a0a73d9c5b902041aa11fd3b36d620d08e64a3b598",
+      "bytes": 63708
     },
     "swift": {
       "arquivo": "assets/icones/lojas/swift.png",
@@ -170,13 +170,13 @@
     "CID-TRES-LAGOAS-MS": {
       "amigao": {
         "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/amigao.png",
-        "sha256": "c390f6ab73d7bf3c3ed8ce8c511fc701cbec5954d49586d7ca7888dab31284d8",
-        "bytes": 99362
+        "sha256": "62dcb88f173ca349d4b1beee5683e0319b7e25c77c4e2db990c563cc5d6234b7",
+        "bytes": 52876
       },
       "proenca": {
         "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/proenca.png",
-        "sha256": "4cdc45df7b6c81c263a9a91f4defeccd64cd7888fe73e9d2ca882222f4732c88",
-        "bytes": 59591
+        "sha256": "f746560046de1a7eaad9c3f4f0c780d92e9eb3516a3daabfb7e3d2b31579f980",
+        "bytes": 47115
       },
       "bigmart": {
         "arquivo": "assets/icones/cidades/cid-tres-lagoas-ms/lojas/bigmart.png",
