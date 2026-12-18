@@ -1,0 +1,19 @@
+{
+  "versao": 1,
+  "avisos": [
+    {
+      "id": "NDX-TESTE-ARACATUBA-20261218012815",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 100,
+      "cidade": [
+        "CID-ARACATUBA-SP"
+      ],
+      "titulo": "Teste de comunicação",
+      "texto": "Esta é uma simulação do Panfletos 3L. Nenhuma ação é necessária.",
+      "inicio": "2026-12-18T01:28:15.681Z",
+      "publicado_em": "2026-12-18T01:28:15.681Z",
+      "expira": "2026-12-18T01:38:15.681Z"
+    }
+  ]
+}
