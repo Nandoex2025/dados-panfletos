@@ -1,0 +1,43 @@
+{
+  "versao": 1,
+  "edicoes": {
+    "croqui-a18": {
+      "croqui.favoritos-inativo-contorno": "#FFF6FF",
+      "croqui.categoria-contorno": "#CBC8B9",
+      "croqui.busca-contorno": "#CBC8B9",
+      "croqui.marca-inativo-contorno": "#FFF6FF",
+      "croqui.preco-qtd-inativo-contorno": "#FFF6FF",
+      "croqui.usuario-texto": "#C9E7A0",
+      "croqui.cabecalho-acao-icone": "#C9E7A0",
+      "croqui.favoritos-inativo-texto": "#F1CD80",
+      "croqui.pra-voce-inativo-texto": "#F1CD80",
+      "croqui.lista-ativa-inativo-texto": "#F1CD80",
+      "croqui.botao-listas-texto": "#CBC8B9",
+      "croqui.botao-produtos-inativo-texto": "#557A94",
+      "croqui.botao-lojas-inativo-texto": "#557A94",
+      "croqui.preco-texto-quantidade": "#CBC8B9",
+      "logo.tema.titulo2": "#F3D25E",
+      "logo.tema.titulo3": "#EEE5D2",
+      "logo.tema.titulo1": "#EEE5D2",
+      "croqui.ofertas": "#254B67",
+      "croqui.categoria-fundo": "#557A94",
+      "croqui.lista-ativa-ativo-fundo": "#C9E7A0",
+      "croqui.preco-qtd-ativo-fundo": "#A0E778",
+      "croqui.pra-voce-ativo-fundo": "#C9E7A0",
+      "croqui.favoritos-ativo-fundo": "#C9E7A0",
+      "croqui.marca-ativo-fundo": "#A0E778",
+      "croqui.favoritos-ativo-contorno": "#CBC8B9",
+      "croqui.pra-voce-ativo-contorno": "#CBC8B9",
+      "croqui.preco-qtd-ativo-contorno": "#CBC8B9",
+      "croqui.marca-ativo-contorno": "#CBC8B9",
+      "croqui.cabecalho-cidade-texto": "#C9E7A0",
+      "croqui.categoria-texto": "#224E73",
+      "croqui.favoritos-ativo-texto": "#C9E7A0",
+      "croqui.pra-voce-ativo-texto": "#C9E7A0",
+      "croqui.lista-ativa-ativo-texto": "#C9E7A0",
+      "croqui.busca-texto": "#C9E7A0",
+      "croqui.busca-x-ativo": "#C4ECE4",
+      "croqui.categoria-x-ativo": "#C4ECE4"
+    }
+  }
+}
