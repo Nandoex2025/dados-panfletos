@@ -17,7 +17,7 @@
     },
     {
       "id": "NDX-MELHORIAS-ANDROID0943-IOS41",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 10,
       "cidade": "*",
@@ -26,6 +26,22 @@
       "inicio": "2026-12-21T15:10:24.455Z",
       "publicado_em": "2026-12-21T15:10:24.455Z",
       "expira": "2026-12-28T15:10:24.455Z"
+    },
+    {
+      "id": "NDX-NOVIDADES-ACESSIBILIDADE-20261221",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 10,
+      "cidade": "*",
+      "titulo": "Novidades e dicas de voz",
+      "texto": "Nas versões de teste do Panfletos 3L, as Ofertas Detalhadas estão mais compactas. Quando a oferta tem uma página vinculada, «Ver panfleto» abre direto nela. Também ajustamos o visual de Minhas Listas e dos avisos.\n\nQuer usar a voz? Abra a Central de Acessibilidade pelo ícone ao lado do microfone do rodapé e ative o assistente. Experimente «Mostre as ofertas», «Leia as ofertas do Amigão» ou «Abra minhas listas». Use Apenas auxiliar para começar e escolha o modo Proativo só se quiser sugestões.\n\nToque em Ver detalhes para mais dicas ou em OK para confirmar a leitura.",
+      "inicio": "2026-12-21T17:54:00Z",
+      "publicado_em": "2026-12-21T17:54:00Z",
+      "expira": "2026-12-28T18:00:00Z",
+      "detalhes": {
+        "titulo": "Dicas do assistente de voz",
+        "texto": "1. Para conversar com o assistente, use o microfone do rodapé. O microfone da barra de busca é para ditar a pesquisa.\n\n2. Diga «Mostre as ofertas». Se a assistente pedir um detalhe, diga um produto, uma categoria ou uma loja, como «Açougue» ou «Amigão».\n\n3. Quando a assistente perguntar se quer ouvir as opções, responda «Sim», «Não» ou «Leia as opções». Se aparecerem alternativas numeradas, você também pode tocar na opção.\n\n4. Ao ouvir uma oferta, confira a quantidade da embalagem, o preço equivalente por medida e as condições, como quantidade mínima ou uso do app da loja.\n\n5. Para parar a leitura, use «Parar voz» na Central de Acessibilidade.\n\nEm teste para uma próxima versão: alternar ou combinar lojas sem perder a categoria, limpar só as lojas ou categorias e ouvir ofertas de uma mesma loja em uma leitura mais curta. Essas melhorias ainda não estão nas versões instaláveis."
+      }
     }
   ]
 }
