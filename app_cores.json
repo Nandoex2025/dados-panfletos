@@ -92,6 +92,95 @@
       "croqui.favoritos-ativo-fundo": "#B6F94D",
       "croqui.preco-qtd-ativo-contorno": "#5C525C",
       "croqui.busca": "#FFF9EE"
+    },
+    "croqui-a13": {
+      "croqui.lista-ativa-ativo-fundo": "#E7E4E4",
+      "croqui.favoritos-ativo-fundo": "#FFEEA8",
+      "croqui.botao-menus-ativo-fundo": "#3E7EB3",
+      "croqui.botao-listas-fundo": "#4F6C3C",
+      "croqui.pra-voce-ativo-fundo": "#FFEEA8",
+      "croqui.preco-qtd-ativo-fundo": "#E7E4E4",
+      "croqui.marca-ativo-fundo": "#E7E4E4"
+    },
+    "croqui-a08": {
+      "croqui.botao-listas-fundo": "#FFE942",
+      "croqui.busca": "#D9D7CB",
+      "croqui.lista-ativa-ativo-fundo": "#DC383A",
+      "croqui.marca-ativo-fundo": "#DC383A",
+      "croqui.marca-inativo-fundo": "#DC383A",
+      "croqui.categoria-fundo": "#D9D7CB",
+      "croqui.preco-qtd-inativo-fundo": "#DC383A",
+      "croqui.pra-voce-ativo-fundo": "#FFF3AB",
+      "croqui.lista-ativa-inativo-fundo": "#DC383A",
+      "croqui.favoritos-ativo-fundo": "#FFF3AB",
+      "croqui.botao-menus-inativo-fundo": "#D9D7CB"
+    },
+    "croqui-a09": {
+      "croqui.rodape-icone-ativo": "#66EACF",
+      "croqui.marca-ativo-fundo": "#66EACF",
+      "croqui.usuario-texto": "#66EACF",
+      "croqui.favoritos-ativo-fundo": "#A805A7",
+      "croqui.controle-icone-ativo": "#66EACF",
+      "croqui.cabecalho-acao-icone": "#66EACF",
+      "croqui.lista-ativa-ativo-fundo": "#66EACF",
+      "croqui.preco-qtd-ativo-fundo": "#66EACF"
+    },
+    "croqui-a14": {
+      "croqui.preco-qtd-ativo-fundo": "#A7E87D",
+      "croqui.marca-inativo-fundo": "#8F9CD3",
+      "croqui.marca-ativo-fundo": "#A7E87D",
+      "croqui.lista-ativa-inativo-fundo": "#8F9CD3",
+      "croqui.preco-qtd-inativo-fundo": "#8F9CD3",
+      "croqui.lista-ativa-ativo-fundo": "#A7E87D",
+      "croqui.favoritos-ativo-fundo": "#2552F8"
+    },
+    "croqui-a12": {
+      "croqui.pra-voce-ativo-fundo": "#A0E778",
+      "croqui.preco-qtd-ativo-fundo": "#C64106",
+      "croqui.botao-listas-fundo": "#729DC0",
+      "croqui.botao-menus-ativo-fundo": "#729DC0",
+      "croqui.lista-ativa-ativo-fundo": "#C64106",
+      "croqui.favoritos-ativo-fundo": "#A0E778",
+      "croqui.marca-ativo-fundo": "#C64106"
+    },
+    "croqui-a10": {
+      "croqui.pra-voce-ativo-fundo": "#A7E87D",
+      "croqui.botao-menus-ativo-fundo": "#4258B3",
+      "croqui.lista-ativa-ativo-fundo": "#58BDF8",
+      "croqui.preco-qtd-ativo-fundo": "#58BDF8",
+      "croqui.botao-listas-fundo": "#4258B3",
+      "croqui.marca-ativo-fundo": "#58BDF8"
+    },
+    "croqui-a15": {
+      "croqui.lista-ativa-ativo-fundo": "#F5EFE8",
+      "croqui.botao-listas-fundo": "#F0EAFD",
+      "croqui.marca-ativo-fundo": "#F5EFE8",
+      "croqui.categoria-fundo": "#F0EAFD",
+      "croqui.preco-qtd-inativo-fundo": "#FFD4DB",
+      "croqui.busca": "#F0EAFD",
+      "croqui.botao-menus-ativo-fundo": "#54DBEE",
+      "croqui.marca-inativo-fundo": "#FFD4DB",
+      "croqui.favoritos-ativo-fundo": "#54DBEE",
+      "croqui.botao-menus-inativo-fundo": "#F0EAFD",
+      "croqui.pra-voce-inativo-fundo": "#F0EAFD",
+      "croqui.favoritos-inativo-fundo": "#F0EAFD",
+      "croqui.ofertas": "#F0EAFD",
+      "croqui.preco-qtd-ativo-fundo": "#F5EFE8",
+      "croqui.lista-ativa-inativo-fundo": "#FFD4DB"
+    },
+    "croqui-a11": {
+      "croqui.pra-voce-inativo-fundo": "#BFF1E7",
+      "croqui.botao-menus-ativo-fundo": "#8EDC6B",
+      "croqui.lista-ativa-ativo-fundo": "#9E1505",
+      "croqui.pra-voce-ativo-fundo": "#5CE5DC",
+      "croqui.marca-ativo-fundo": "#9E1505",
+      "croqui.preco-qtd-ativo-fundo": "#9E1505",
+      "croqui.favoritos-inativo-fundo": "#BFF1E7",
+      "croqui.botao-listas-fundo": "#854D6F",
+      "croqui.favoritos-ativo-fundo": "#5CE5DC",
+      "croqui.botao-menus-inativo-fundo": "#854D6F",
+      "croqui.categoria-fundo": "#E6F7F2",
+      "croqui.busca": "#E6F7F2"
     }
   }
 }
