@@ -14,6 +14,18 @@
       "inicio": "2026-12-18T01:28:15.681Z",
       "publicado_em": "2026-12-18T01:28:15.681Z",
       "expira": "2026-12-18T01:38:15.681Z"
+    },
+    {
+      "id": "NDX-MELHORIAS-ANDROID0943-IOS41",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 10,
+      "cidade": "*",
+      "titulo": "Novidades no Panfletos 3L",
+      "texto": "As novas versões de teste do Panfletos 3L chegaram: Android 0.9.43 e iPhone Build 41. As Ofertas Detalhadas ficaram mais compactas e, quando a oferta tem uma página de encarte vinculada, Ver panfleto abre direto nela. Minhas Listas ganhou cartões mais compactos e ícones alinhados. O assistente de voz mantém a loja selecionada ao refinar a busca, pode ler as ofertas e fala o preço equivalente por medida. Também melhoramos os botões e as cores dos avisos. Toque em OK para fechar este aviso.",
+      "inicio": "2026-12-21T15:10:24.455Z",
+      "publicado_em": "2026-12-21T15:10:24.455Z",
+      "expira": "2026-12-28T15:10:24.455Z"
     }
   ]
 }
