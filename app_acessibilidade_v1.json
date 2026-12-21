@@ -1,0 +1,152 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "dialogos": [
+    {
+      "id": "MOSTRAR_OFERTAS",
+      "ativo": true,
+      "acao": "MOSTRAR_OFERTAS",
+      "gatilhos": [
+        "mostre as ofertas",
+        "quero ver as ofertas",
+        "exiba as ofertas"
+      ],
+      "fala": "Deseja um produto, categoria ou loja em específico?"
+    },
+    {
+      "id": "LER_OFERTAS",
+      "ativo": true,
+      "acao": "LER_OFERTAS",
+      "gatilhos": [
+        "leia as ofertas",
+        "quero ouvir as ofertas",
+        "fale as ofertas"
+      ],
+      "fala": "Posso ler as ofertas que estão na grade."
+    },
+    {
+      "id": "TODAS_LOJAS",
+      "ativo": true,
+      "acao": "TODAS_LOJAS",
+      "gatilhos": [
+        "mostre todas as lojas",
+        "volte para todas as lojas",
+        "remova o filtro de loja"
+      ],
+      "fala": "Voltei a mostrar todas as lojas."
+    },
+    {
+      "id": "TODAS_CATEGORIAS",
+      "ativo": true,
+      "acao": "TODAS_CATEGORIAS",
+      "gatilhos": [
+        "mostre todas as categorias",
+        "volte para todas as categorias",
+        "remova o filtro de categoria"
+      ],
+      "fala": "Voltei a mostrar todas as categorias."
+    },
+    {
+      "id": "LIMPAR_FILTROS",
+      "ativo": true,
+      "acao": "LIMPAR_FILTROS",
+      "gatilhos": [
+        "limpe os filtros",
+        "limpar todos os filtros",
+        "remova os filtros"
+      ],
+      "fala": "Os filtros de ofertas foram limpos."
+    },
+    {
+      "id": "SEGUIR_LEITURA",
+      "ativo": true,
+      "acao": "SEGUIR_LEITURA",
+      "gatilhos": [
+        "pode continuar",
+        "leia as próximas",
+        "quero ouvir mais"
+      ],
+      "fala": "Vou ler as próximas ofertas."
+    },
+    {
+      "id": "ENCERRAR_LEITURA",
+      "ativo": true,
+      "acao": "ENCERRAR_LEITURA",
+      "gatilhos": [
+        "pare a leitura",
+        "pode parar",
+        "não quero ouvir mais"
+      ],
+      "fala": "Parei a leitura. As ofertas continuam na tela."
+    },
+    {
+      "id": "AJUDA_VOZ",
+      "ativo": true,
+      "acao": "AJUDA_VOZ",
+      "gatilhos": [
+        "ajuda de voz",
+        "quais são os comandos",
+        "como usar a voz"
+      ],
+      "fala": "Veja exemplos de comandos na Central."
+    }
+  ],
+  "guia": [
+    {
+      "id": "MOSTRAR_OFERTAS",
+      "ativo": true,
+      "titulo": "Mostrar ofertas",
+      "exemplo": "Mostre as ofertas",
+      "descricao": "Limpa os filtros da grade e pergunta se você prefere um produto, categoria ou loja. Não muda suas listas nem o carrinho."
+    },
+    {
+      "id": "LER_OFERTAS",
+      "ativo": true,
+      "titulo": "Ouvir ofertas",
+      "exemplo": "Leia as ofertas",
+      "descricao": "Lê os preços da grade atual. Exemplo: diga “Açougue do Amigão”, depois “E no Nova Estrela e Big Mart?” e, por fim, “Leia as ofertas”. A categoria continua em Açougue."
+    },
+    {
+      "id": "TODAS_LOJAS",
+      "ativo": true,
+      "titulo": "Retirar o filtro de loja",
+      "exemplo": "Mostre todas as lojas",
+      "descricao": "Volta a exibir as lojas sem mudar os outros filtros."
+    },
+    {
+      "id": "TODAS_CATEGORIAS",
+      "ativo": true,
+      "titulo": "Retirar o filtro de categoria",
+      "exemplo": "Mostre todas as categorias",
+      "descricao": "Volta a exibir as categorias sem mudar os outros filtros."
+    },
+    {
+      "id": "LIMPAR_FILTROS",
+      "ativo": true,
+      "titulo": "Limpar filtros",
+      "exemplo": "Limpe os filtros",
+      "descricao": "Retorna à visão geral de ofertas. Não limpa suas listas ou seu carrinho."
+    },
+    {
+      "id": "SEGUIR_LEITURA",
+      "ativo": true,
+      "titulo": "Continuar a leitura",
+      "exemplo": "Pode continuar",
+      "descricao": "Diga quando o assistente perguntar se você quer ouvir mais ofertas."
+    },
+    {
+      "id": "ENCERRAR_LEITURA",
+      "ativo": true,
+      "titulo": "Parar a leitura",
+      "exemplo": "Pare a leitura",
+      "descricao": "Encerra a leitura quando o assistente estiver esperando sua resposta. A grade fica na tela."
+    },
+    {
+      "id": "AJUDA_VOZ",
+      "ativo": true,
+      "titulo": "Abrir ajuda de voz",
+      "exemplo": "Ajuda de voz",
+      "descricao": "Mostra exemplos para consultar ofertas e filtros no seu ritmo."
+    }
+  ]
+}
