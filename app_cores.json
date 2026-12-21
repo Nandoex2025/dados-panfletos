@@ -50,7 +50,8 @@
       "croqui.controle-icone-ativo": "#BEFB74",
       "croqui.preco-texto-valor": "#5F8491",
       "croqui.botao-listas-fundo": "#215272",
-      "croqui.botao-menus-ativo-contorno": "#92A4B6"
+      "croqui.botao-menus-ativo-contorno": "#92A4B6",
+      "croqui.economia": "#E1C2E4"
     },
     "croqui-a16": {
       "croqui.marca-inativo-fundo": "#9B6232",
@@ -67,7 +68,11 @@
       "croqui.rodape-icone-inativo": "#7EE7FB",
       "croqui.lista-ativa-ativo-fundo": "#7EE7FB",
       "croqui.lista-ativa-inativo-fundo": "#9B6232",
-      "croqui.busca": "#F2DBC2"
+      "croqui.busca": "#F2DBC2",
+      "croqui.economia": "#8D51EB",
+      "croqui.rodape-icone-ativo": "#8FD3FF",
+      "croqui.economia-contorno": "#4A2A77",
+      "croqui.economia-neutro": "#9E2C05"
     },
     "croqui-a17": {
       "croqui.marca-ativo-fundo": "#FFE942",
@@ -91,7 +96,8 @@
       "croqui.botao-menus-ativo-fundo": "#6EE6CB",
       "croqui.favoritos-ativo-fundo": "#B6F94D",
       "croqui.preco-qtd-ativo-contorno": "#5C525C",
-      "croqui.busca": "#FFF9EE"
+      "croqui.busca": "#FFF9EE",
+      "croqui.economia": "#5AE2B2"
     },
     "croqui-a13": {
       "croqui.lista-ativa-ativo-fundo": "#E7E4E4",
@@ -100,20 +106,29 @@
       "croqui.botao-listas-fundo": "#4F6C3C",
       "croqui.pra-voce-ativo-fundo": "#FFEEA8",
       "croqui.preco-qtd-ativo-fundo": "#E7E4E4",
-      "croqui.marca-ativo-fundo": "#E7E4E4"
+      "croqui.marca-ativo-fundo": "#E7E4E4",
+      "croqui.economia": "#74DDFB",
+      "croqui.economia-neutro": "#EEF7EB",
+      "croqui.economia-contorno": "#253F7B"
     },
     "croqui-a08": {
-      "croqui.botao-listas-fundo": "#FFE942",
+      "croqui.botao-listas-fundo": "#D9D7CB",
       "croqui.busca": "#D9D7CB",
-      "croqui.lista-ativa-ativo-fundo": "#DC383A",
-      "croqui.marca-ativo-fundo": "#DC383A",
-      "croqui.marca-inativo-fundo": "#DC383A",
+      "croqui.lista-ativa-ativo-fundo": "#D9D7CB",
+      "croqui.marca-ativo-fundo": "#D9D7CB",
+      "croqui.marca-inativo-fundo": "#6EE6CB",
       "croqui.categoria-fundo": "#D9D7CB",
-      "croqui.preco-qtd-inativo-fundo": "#DC383A",
+      "croqui.preco-qtd-inativo-fundo": "#6EE6CB",
       "croqui.pra-voce-ativo-fundo": "#FFF3AB",
-      "croqui.lista-ativa-inativo-fundo": "#DC383A",
+      "croqui.lista-ativa-inativo-fundo": "#6EE6CB",
       "croqui.favoritos-ativo-fundo": "#FFF3AB",
-      "croqui.botao-menus-inativo-fundo": "#D9D7CB"
+      "croqui.botao-menus-inativo-fundo": "#D9D7CB",
+      "croqui.preco-qtd-inativo-texto": "#6EE6CB",
+      "croqui.preco-qtd-ativo-fundo": "#D9D7CB",
+      "croqui.lista-ativa-inativo-texto": "#6EE6CB",
+      "croqui.economia-contorno": "#171416",
+      "croqui.economia": "#FFE942",
+      "croqui.marca-inativo-texto": "#6EE6CB"
     },
     "croqui-a09": {
       "croqui.rodape-icone-ativo": "#66EACF",
@@ -123,7 +138,8 @@
       "croqui.controle-icone-ativo": "#66EACF",
       "croqui.cabecalho-acao-icone": "#66EACF",
       "croqui.lista-ativa-ativo-fundo": "#66EACF",
-      "croqui.preco-qtd-ativo-fundo": "#66EACF"
+      "croqui.preco-qtd-ativo-fundo": "#66EACF",
+      "croqui.economia": "#FF87CC"
     },
     "croqui-a14": {
       "croqui.preco-qtd-ativo-fundo": "#A7E87D",
@@ -132,7 +148,9 @@
       "croqui.lista-ativa-inativo-fundo": "#8F9CD3",
       "croqui.preco-qtd-inativo-fundo": "#8F9CD3",
       "croqui.lista-ativa-ativo-fundo": "#A7E87D",
-      "croqui.favoritos-ativo-fundo": "#2552F8"
+      "croqui.favoritos-ativo-fundo": "#2552F8",
+      "croqui.economia": "#58BDF8",
+      "croqui.economia-neutro": "#EFECFE"
     },
     "croqui-a12": {
       "croqui.pra-voce-ativo-fundo": "#A0E778",
@@ -141,15 +159,24 @@
       "croqui.botao-menus-ativo-fundo": "#729DC0",
       "croqui.lista-ativa-ativo-fundo": "#C64106",
       "croqui.favoritos-ativo-fundo": "#A0E778",
-      "croqui.marca-ativo-fundo": "#C64106"
+      "croqui.marca-ativo-fundo": "#C64106",
+      "croqui.economia": "#FFE05D",
+      "croqui.economia-neutro": "#D8F1F9"
     },
     "croqui-a10": {
       "croqui.pra-voce-ativo-fundo": "#A7E87D",
-      "croqui.botao-menus-ativo-fundo": "#4258B3",
-      "croqui.lista-ativa-ativo-fundo": "#58BDF8",
-      "croqui.preco-qtd-ativo-fundo": "#58BDF8",
-      "croqui.botao-listas-fundo": "#4258B3",
-      "croqui.marca-ativo-fundo": "#58BDF8"
+      "croqui.botao-menus-ativo-fundo": "#54DBEE",
+      "croqui.lista-ativa-ativo-fundo": "#FF75A7",
+      "croqui.preco-qtd-ativo-fundo": "#FF75A7",
+      "croqui.botao-listas-fundo": "#F6CDE9",
+      "croqui.marca-ativo-fundo": "#FF75A7",
+      "croqui.lista-ativa-inativo-fundo": "#72E7CA",
+      "croqui.economia": "#FFFFFF",
+      "croqui.economia-contorno": "#19243A",
+      "croqui.botao-menus-inativo-fundo": "#F6CDE9",
+      "croqui.marca-inativo-fundo": "#72E7CA",
+      "croqui.preco-qtd-inativo-fundo": "#72E7CA",
+      "croqui.economia-neutro": "#FFFAF5"
     },
     "croqui-a15": {
       "croqui.lista-ativa-ativo-fundo": "#F5EFE8",
@@ -166,7 +193,8 @@
       "croqui.favoritos-inativo-fundo": "#F0EAFD",
       "croqui.ofertas": "#F0EAFD",
       "croqui.preco-qtd-ativo-fundo": "#F5EFE8",
-      "croqui.lista-ativa-inativo-fundo": "#FFD4DB"
+      "croqui.lista-ativa-inativo-fundo": "#FFD4DB",
+      "croqui.economia": "#FFF9EE"
     },
     "croqui-a11": {
       "croqui.pra-voce-inativo-fundo": "#BFF1E7",
@@ -180,7 +208,37 @@
       "croqui.favoritos-ativo-fundo": "#5CE5DC",
       "croqui.botao-menus-inativo-fundo": "#854D6F",
       "croqui.categoria-fundo": "#E6F7F2",
-      "croqui.busca": "#E6F7F2"
+      "croqui.busca": "#E6F7F2",
+      "croqui.economia": "#BFF1E7"
+    },
+    "croqui-a07": {
+      "croqui.marca-ativo-fundo": "#9BF264",
+      "croqui.economia": "#8D51EB",
+      "croqui.lista-ativa-ativo-fundo": "#9BF264",
+      "croqui.preco-qtd-ativo-fundo": "#9BF264",
+      "croqui.marca-inativo-fundo": "#B7F2EA",
+      "croqui.preco-qtd-inativo-fundo": "#B7F2EA",
+      "croqui.favoritos-ativo-fundo": "#8D51EB",
+      "croqui.botao-listas-fundo": "#E4FCF0",
+      "logo.tema.titulo3": "#B7F2EA",
+      "croqui.botao-menus-inativo-fundo": "#E4FCF0",
+      "croqui.botao-menus-ativo-fundo": "#E4FCF0",
+      "croqui.lista-ativa-inativo-fundo": "#B7F2EA",
+      "logo.tema.titulo2": "#9BF264"
+    },
+    "croqui-a06": {
+      "croqui.lista-ativa-ativo-fundo": "#E1D0E7",
+      "croqui.favoritos-ativo-fundo": "#ACEC71",
+      "croqui.economia": "#FFFFFF",
+      "croqui.botao-menus-inativo-fundo": "#FF79C6",
+      "croqui.botao-listas-fundo": "#6AB5E4",
+      "croqui.pra-voce-ativo-fundo": "#ACEC71",
+      "croqui.preco-qtd-ativo-fundo": "#E1D0E7",
+      "croqui.marca-inativo-fundo": "#FFD2E3",
+      "croqui.marca-ativo-fundo": "#E1D0E7",
+      "croqui.lista-ativa-inativo-fundo": "#FFD2E3",
+      "croqui.botao-menus-ativo-fundo": "#6AB5E4",
+      "croqui.preco-qtd-inativo-fundo": "#FFD2E3"
     }
   }
 }
