@@ -1,1 +1,11 @@
-{"versao":1,"android":{},"ios":{}}
+{
+  "versao": 1,
+  "android": {
+    "apk": {
+      "publicado": true,
+      "versao": "0.9.45",
+      "url_alternativa": "https://drive.google.com/file/d/1glPWXmxgNmXvvW3G9VRW7maY8ualtTlf/view"
+    }
+  },
+  "ios": {}
+}
