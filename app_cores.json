@@ -83,7 +83,10 @@
       "croqui.botao-listas-texto": "#273F55",
       "croqui.botao-menus-ativo-texto": "#273F55",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#9B6232",
-      "croqui.contorno": "#9B6232"
+      "croqui.contorno": "#9B6232",
+      "croqui.popup-botao-positivo-fundo": "#4ED4CE",
+      "croqui.popup-botao-negativo-fundo": "#E6F7F2",
+      "croqui.popup-botao-unico-fundo": "#E6F7F2"
     },
     "croqui-a17": {
       "croqui.marca-ativo-fundo": "#FFE942",
@@ -109,8 +112,11 @@
       "croqui.preco-qtd-ativo-contorno": "#5C525C",
       "croqui.busca": "#FFF9EE",
       "croqui.economia": "#5AE2B2",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#937D45",
-      "croqui.contorno": "#937D45"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#5C525C",
+      "croqui.contorno": "#5C525C",
+      "croqui.popup-botao-positivo-fundo": "#FFDA33",
+      "croqui.popup-botao-negativo-fundo": "#E7D7B8",
+      "croqui.popup-botao-unico-fundo": "#EBE7D2"
     },
     "croqui-a13": {
       "croqui.lista-ativa-ativo-fundo": "#E7E4E4",
@@ -145,7 +151,9 @@
       "croqui.economia": "#FFE942",
       "croqui.marca-inativo-texto": "#6EE6CB",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDEB8C",
-      "croqui.contorno": "#FDEB8C"
+      "croqui.contorno": "#FDEB8C",
+      "croqui.popup-botao-negativo-fundo": "#E0D3D7",
+      "croqui.popup-botao-unico-fundo": "#E0D3D7"
     },
     "croqui-a09": {
       "croqui.rodape-icone-ativo": "#66EACF",
@@ -158,7 +166,11 @@
       "croqui.preco-qtd-ativo-fundo": "#66EACF",
       "croqui.economia": "#FF87CC",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDB0DE",
-      "croqui.contorno": "#FDB0DE"
+      "croqui.contorno": "#FDB0DE",
+      "croqui.botao-menus-ativo-texto": "#FFADDC",
+      "croqui.popup-botao-positivo-fundo": "#FDB0DE",
+      "croqui.popup-botao-negativo-fundo": "#FFF9EE",
+      "croqui.popup-botao-unico-fundo": "#FFF9EE"
     },
     "croqui-a14": {
       "croqui.preco-qtd-ativo-fundo": "#A7E87D",
@@ -183,8 +195,15 @@
       "croqui.marca-ativo-fundo": "#C64106",
       "croqui.economia": "#FFE05D",
       "croqui.economia-neutro": "#D8F1F9",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#978244",
-      "croqui.contorno": "#978244"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#739AAC",
+      "croqui.contorno": "#739AAC",
+      "croqui.botao-menus-inativo-contorno": "#739AAC",
+      "croqui.botao-listas-contorno": "#739AAC",
+      "croqui.favoritos-inativo-contorno": "#739AAC",
+      "croqui.pra-voce-inativo-contorno": "#739AAC",
+      "croqui.marca-inativo-contorno": "#739AAC",
+      "croqui.botao-menus-ativo-contorno": "#15243A",
+      "croqui.preco-qtd-inativo-contorno": "#739AAC"
     },
     "croqui-a10": {
       "croqui.pra-voce-ativo-fundo": "#A7E87D",
@@ -200,8 +219,15 @@
       "croqui.marca-inativo-fundo": "#72E7CA",
       "croqui.preco-qtd-inativo-fundo": "#72E7CA",
       "croqui.economia-neutro": "#FFFAF5",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDD3A5",
-      "croqui.contorno": "#FDD3A5"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A8B7BF",
+      "croqui.contorno": "#A8B7BF",
+      "croqui.popup-botao-positivo-fundo": "#DFF9EC",
+      "croqui.popup-botao-negativo-fundo": "#EAECEF",
+      "croqui.pra-voce-inativo-contorno": "#A8B7BF",
+      "croqui.preco-qtd-inativo-contorno": "#A8B7BF",
+      "croqui.popup-botao-unico-fundo": "#EAECEF",
+      "croqui.marca-inativo-contorno": "#A8B7BF",
+      "croqui.favoritos-inativo-contorno": "#A8B7BF"
     },
     "croqui-a15": {
       "croqui.lista-ativa-ativo-fundo": "#F5EFE8",
@@ -220,8 +246,25 @@
       "croqui.preco-qtd-ativo-fundo": "#F5EFE8",
       "croqui.lista-ativa-inativo-fundo": "#FFD4DB",
       "croqui.economia": "#FFF9EE",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#B5E4FD",
-      "croqui.contorno": "#B5E4FD"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#54DBEE",
+      "croqui.contorno": "#54DBEE",
+      "croqui.preco-qtd-inativo-contorno": "#4152BF",
+      "croqui.marca-inativo-contorno": "#4152BF",
+      "croqui.popup-botao-unico-fundo": "#F0EAFD",
+      "croqui.botao-menus-inativo-contorno": "#4152BF",
+      "croqui.busca-contorno": "#4152BF",
+      "croqui.botao-menus-ativo-contorno": "#4152BF",
+      "croqui.favoritos-inativo-contorno": "#4152BF",
+      "croqui.favoritos-ativo-contorno": "#4152BF",
+      "croqui.preco-qtd-ativo-contorno": "#4152BF",
+      "croqui.botao-listas-contorno": "#4152BF",
+      "croqui.marca-ativo-contorno": "#4152BF",
+      "croqui.popup-botao-positivo-fundo": "#CF8BAA",
+      "croqui.popup-botao-negativo-fundo": "#F0EAFD",
+      "croqui.categoria-contorno": "#4152BF",
+      "croqui.pra-voce-ativo-fundo": "#54DBEE",
+      "croqui.pra-voce-ativo-contorno": "#4152BF",
+      "croqui.pra-voce-inativo-contorno": "#4152BF"
     },
     "croqui-a11": {
       "croqui.pra-voce-inativo-fundo": "#BFF1E7",
@@ -237,8 +280,12 @@
       "croqui.categoria-fundo": "#E6F7F2",
       "croqui.busca": "#E6F7F2",
       "croqui.economia": "#BFF1E7",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A5823C",
-      "croqui.contorno": "#A5823C"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#402136",
+      "croqui.contorno": "#402136",
+      "croqui.marca-inativo-contorno": "#D9D2DD",
+      "croqui.categoria-contorno": "#402136",
+      "croqui.preco-qtd-inativo-contorno": "#D9D2DD",
+      "croqui.busca-contorno": "#402136"
     },
     "croqui-a07": {
       "croqui.marca-ativo-fundo": "#9BF264",
@@ -255,14 +302,16 @@
       "croqui.lista-ativa-inativo-fundo": "#B7F2EA",
       "logo.tema.titulo2": "#9BF264",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#6F5398",
-      "croqui.contorno": "#6F5398"
+      "croqui.contorno": "#6F5398",
+      "croqui.popup-botao-negativo-fundo": "#D6E0EC",
+      "croqui.popup-botao-unico-fundo": "#D6E0EC"
     },
     "croqui-a06": {
       "croqui.lista-ativa-ativo-fundo": "#E1D0E7",
       "croqui.favoritos-ativo-fundo": "#ACEC71",
-      "croqui.economia": "#FFFFFF",
+      "croqui.economia": "#FF79C6",
       "croqui.botao-menus-inativo-fundo": "#FF79C6",
-      "croqui.botao-listas-fundo": "#6AB5E4",
+      "croqui.botao-listas-fundo": "#FF79C6",
       "croqui.pra-voce-ativo-fundo": "#ACEC71",
       "croqui.preco-qtd-ativo-fundo": "#E1D0E7",
       "croqui.marca-inativo-fundo": "#FFD2E3",
@@ -270,24 +319,95 @@
       "croqui.lista-ativa-inativo-fundo": "#FFD2E3",
       "croqui.botao-menus-ativo-fundo": "#6AB5E4",
       "croqui.preco-qtd-inativo-fundo": "#FFD2E3",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDA8DB",
-      "croqui.contorno": "#FDA8DB"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#795FA3",
+      "croqui.contorno": "#795FA3",
+      "croqui.marca-inativo-contorno": "#795FA3",
+      "croqui.favoritos-ativo-contorno": "#795FA3",
+      "croqui.favoritos-inativo-fundo": "#E1D0E7",
+      "croqui.marca-ativo-contorno": "#795FA3",
+      "croqui.pra-voce-inativo-fundo": "#E1D0E7",
+      "croqui.botao-listas-contorno": "#795FA3",
+      "croqui.pra-voce-inativo-contorno": "#795FA3",
+      "croqui.preco-qtd-inativo-contorno": "#795FA3",
+      "croqui.botao-menus-inativo-contorno": "#795FA3",
+      "croqui.favoritos-inativo-contorno": "#795FA3",
+      "croqui.pra-voce-ativo-contorno": "#795FA3"
     },
     "croqui-a05": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A9E6FD",
-      "croqui.contorno": "#A9E6FD"
+      "croqui.contorno": "#A9E6FD",
+      "croqui.busca": "#F2D9B9",
+      "croqui.popup-botao-negativo-fundo": "#D9D2DD",
+      "croqui.pra-voce-ativo-fundo": "#4F2442",
+      "croqui.marca-ativo-fundo": "#FFFFFF",
+      "croqui.pra-voce-inativo-fundo": "#F2D9B9",
+      "croqui.popup-botao-unico-fundo": "#D9D2DD",
+      "croqui.botao-menus-inativo-fundo": "#FBC47C",
+      "croqui.botao-menus-ativo-fundo": "#5CE5DC",
+      "croqui.favoritos-ativo-fundo": "#4F2442",
+      "croqui.lista-ativa-ativo-fundo": "#FFFFFF",
+      "croqui.preco-qtd-ativo-fundo": "#FFFFFF",
+      "croqui.botao-listas-fundo": "#FBC47C",
+      "croqui.economia-neutro": "#FFE566",
+      "croqui.economia": "#5CE5DC",
+      "croqui.categoria-fundo": "#F2D9B9",
+      "croqui.favoritos-inativo-fundo": "#F2D9B9"
     },
     "croqui-a04": {
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDE599",
-      "croqui.contorno": "#FDE599"
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#075043",
+      "croqui.contorno": "#075043",
+      "croqui.categoria-contorno": "#ACC1BF",
+      "croqui.marca-inativo-fundo": "#ACC1BF",
+      "croqui.favoritos-inativo-contorno": "#ACC1BF",
+      "croqui.favoritos-inativo-fundo": "#FFFFFF",
+      "croqui.botao-menus-inativo-contorno": "#ACC1BF",
+      "croqui.botao-listas-contorno": "#ACC1BF",
+      "croqui.marca-inativo-contorno": "#ACC1BF",
+      "croqui.busca-contorno": "#ACC1BF",
+      "croqui.pra-voce-ativo-fundo": "#63031F",
+      "croqui.lista-ativa-ativo-fundo": "#F4F4F5",
+      "croqui.preco-qtd-inativo-contorno": "#ACC1BF",
+      "croqui.botao-menus-ativo-contorno": "#FFFFFF",
+      "croqui.popup-botao-unico-fundo": "#ACC1BF",
+      "croqui.botao-listas-fundo": "#467B5B",
+      "croqui.preco-qtd-ativo-fundo": "#F4F4F5",
+      "croqui.pra-voce-inativo-contorno": "#ACC1BF",
+      "croqui.preco-qtd-inativo-fundo": "#ACC1BF",
+      "croqui.economia": "#CBE6D8",
+      "croqui.botao-menus-inativo-fundo": "#467B5B",
+      "croqui.pra-voce-ativo-contorno": "#FFFFFF",
+      "croqui.ofertas": "#CBE6D8",
+      "croqui.marca-ativo-fundo": "#F4F4F5",
+      "croqui.pra-voce-inativo-fundo": "#FFFFFF",
+      "croqui.lista-ativa-inativo-fundo": "#ACC1BF",
+      "croqui.controle-icone-ativo": "#63031F",
+      "croqui.no-carrinho-texto-quantidade": "#467B5B",
+      "croqui.botao-menus-ativo-fundo": "#CBE6D8",
+      "croqui.popup-botao-negativo-fundo": "#ACC1BF",
+      "croqui.popup-botao-positivo-fundo": "#69EBC4"
     },
     "croqui-a02": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A85177",
-      "croqui.contorno": "#A85177"
+      "croqui.contorno": "#A85177",
+      "croqui.favoritos-inativo-fundo": "#FFD4DB",
+      "croqui.marca-ativo-fundo": "#B8A5D3",
+      "croqui.popup-botao-negativo-fundo": "#F5E4F7",
+      "croqui.pra-voce-inativo-fundo": "#FFD4DB",
+      "croqui.popup-botao-unico-fundo": "#F5E4F7",
+      "croqui.favoritos-ativo-fundo": "#E407B4",
+      "croqui.preco-qtd-ativo-fundo": "#B8A5D3",
+      "croqui.lista-ativa-ativo-fundo": "#B8A5D3"
     },
     "croqui-a01": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A8582E",
-      "croqui.contorno": "#A8582E"
+      "croqui.contorno": "#A8582E",
+      "croqui.lista-ativa-ativo-fundo": "#F682BA",
+      "croqui.popup-botao-unico-fundo": "#E6F7F2",
+      "croqui.popup-botao-negativo-fundo": "#E6F7F2",
+      "croqui.preco-qtd-ativo-fundo": "#F682BA",
+      "croqui.favoritos-ativo-fundo": "#4ED4CE",
+      "croqui.marca-ativo-fundo": "#F682BA",
+      "croqui.pra-voce-ativo-fundo": "#4ED4CE"
     },
     "croqui-n06": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A86735",
