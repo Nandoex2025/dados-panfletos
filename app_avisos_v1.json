@@ -29,7 +29,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ACESSIBILIDADE-20261221",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 10,
       "cidade": "*",
@@ -42,6 +42,22 @@
         "titulo": "Dicas do assistente de voz",
         "texto": "1. Para conversar com o assistente, use o microfone do rodapé. O microfone da barra de busca é para ditar a pesquisa.\n\n2. Diga «Mostre as ofertas». Se a assistente pedir um detalhe, diga um produto, uma categoria ou uma loja, como «Açougue» ou «Amigão».\n\n3. Quando a assistente perguntar se quer ouvir as opções, responda «Sim», «Não» ou «Leia as opções». Se aparecerem alternativas numeradas, você também pode tocar na opção.\n\n4. Ao ouvir uma oferta, confira a quantidade da embalagem, o preço equivalente por medida e as condições, como quantidade mínima ou uso do app da loja.\n\n5. Para parar a leitura, use «Parar voz» na Central de Acessibilidade.\n\nEm teste para uma próxima versão: alternar ou combinar lojas sem perder a categoria, limpar só as lojas ou categorias e ouvir ofertas de uma mesma loja em uma leitura mais curta. Essas melhorias ainda não estão nas versões instaláveis."
       }
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0945-IOS43",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 10,
+      "cidade": "*",
+      "titulo": "Novidades e dicas de voz",
+      "texto": "Chegaram as novas versões de teste do Panfletos 3L: Android 0.9.45 e iPhone Build 43. Atualize o aplicativo para experimentar as melhorias.\n\nAtenção, Android: esta versão de teste mudou de assinatura. Antes de desinstalar a versão anterior, salve o que precisar, pois dados locais podem ser perdidos. Depois, instale o APK 0.9.45 pelo link de atualização. É necessária uma única reinstalação; as próximas versões usarão a mesma assinatura. O iPhone não precisa desse procedimento.\n\nConheça a Pam, sua assistente de voz. Ela lê as ofertas mais rapidamente, sem repetir nomes e preços quando a informação já foi dita. Também informa as lojas selecionadas, responde a perguntas sobre o aplicativo e pode orientar você nas buscas e nos filtros. O contorno dos grupos de ofertas ficou mais fino.\n\nAbra a Central de Acessibilidade pelo ícone ao lado do microfone do rodapé. Ative o assistente e as respostas por voz. Para começar, escolha Apenas auxiliar. Escolha Proativo somente se quiser sugestões.\n\nToque em Ver detalhes para aprender novos comandos ou em OK para confirmar a leitura.",
+      "detalhes": {
+        "titulo": "Aprenda a conversar com a Pam",
+        "texto": "1. Use o microfone do rodapé para conversar com a Pam. O microfone da barra de busca continua servindo para ditar a pesquisa. Com o assistente e as respostas por voz ligados, a Pam se apresenta ao iniciar novamente o app ou após um novo login. Você também pode perguntar «Qual é seu nome?».\n\n2. Experimente «Mostre as ofertas» ou fale o produto, a categoria ou a loja que procura, como «Arroz tipo 1» ou «Açougue do Amigão». Os exemplos de lojas dependem do catálogo da sua cidade.\n\n3. Para mudar de loja durante uma busca, diga «E no Nova Estrela?» ou «E no Nova Estrela e Big Mart?». O filtro de categoria permanece. Diga «Todas as lojas» ou «Todas as categorias» para limpar somente esse filtro.\n\n4. Experimente «Favoritos no Amigão» ou «O que tem dos meus favoritos no Amigão?». A Pam informa a loja ou as lojas selecionadas para você lembrar dos filtros ativos.\n\n5. Diga «Leia as ofertas do Amigão». A leitura procura comparar lojas que tenham ofertas vigentes do mesmo produto, em ordem da tela, e informa as condições aplicáveis. Quando o preço é pela mesma medida usada na comparação, não fala o mesmo valor duas vezes. Confira a oferta na tela antes de comprar.\n\n6. Quando a Pam perguntar se deve continuar, diga «Sim», «Continue», «Claro», «Prossiga» ou «Bora lá». Você também pode responder com uma das alternativas numeradas. Diga «Não» ou «Parar», ou use Parar voz na Central para interromper.\n\n7. Quer aprender a usar o app? Pergunte «Como zerar os filtros?», «Como trocar de lista?», «Como visualizar os panfletos?» ou «Como ver ofertas expiradas?». A Pam dá instruções e, quando a ação estiver disponível, oferece ajuda para executá-la ou chegar à tela correspondente.\n\n8. Você decide se quer o assistente em modo Apenas auxiliar ou Proativo, com respostas por voz ligadas ou desligadas. Consulte Comandos de voz na Central de Acessibilidade para descobrir mais possibilidades.\n\nAs ofertas e suas condições podem variar por cidade, loja, data e disponibilidade. O carrinho virtual não realiza compras."
+      },
+      "inicio": "2026-12-22T14:44:29Z",
+      "publicado_em": "2026-12-22T14:44:29Z",
+      "expira": "2026-12-29T14:44:29Z"
     }
   ]
 }
