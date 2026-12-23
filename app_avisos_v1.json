@@ -45,7 +45,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ANDROID0945-IOS43",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 10,
       "cidade": "*",
@@ -58,6 +58,24 @@
       "inicio": "2026-12-22T14:44:29Z",
       "publicado_em": "2026-12-22T14:44:29Z",
       "expira": "2026-12-29T14:44:29Z"
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0949",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 1,
+      "cidade": "*",
+      "titulo": "Atualização Android 0.9.49",
+      "texto": "Chegou a nova versão de teste do Panfletos 3L para Android (0.9.49).\n\nSe você usa Android e ainda tem uma versão anterior, toque no link do APK abaixo ou abra a tela de compartilhamento e escolha Instalar no Android. Quem já tem a versão 0.9.45 ou posterior com a assinatura atual pode instalar por cima da existente. Se já está na 0.9.49, não precisa baixar novamente. Quem ainda usa a 0.9.44 com assinatura antiga deve salvar seus dados locais antes da reinstalação única.\n\niPhone: o TestFlight continua disponível no link https://testflight.apple.com/join/277s53Tu e na tela de compartilhamento. Não instale o APK no iPhone; não há nova versão iOS neste comunicado.\n\nA versão Android traz buscas por voz, histórico de preços e sugestões de carrinho e listas. Toque em OK para confirmar a leitura.",
+      "url": "https://drive.google.com/file/d/1baaNqr_XEaKzpR0VhLZISdf9xgaUPIPA/view",
+      "rotulo_url": "Baixar APK (somente Android)",
+      "inicio": "2026-12-23T07:02:08.294Z",
+      "publicado_em": "2026-12-23T07:02:08.294Z",
+      "expira": "2026-12-30T07:02:08.294Z",
+      "detalhes": {
+        "titulo": "Dicas para testar o assistente",
+        "texto": "Abra a Central de Acessibilidade pelo ícone ao lado do microfone do rodapé e ative o assistente quando desejar. Experimente «Estou no Amigão», «Qual o melhor preço histórico de coxão mole?» ou «Me ajude a montar uma lista». Confira as condições e quantidades antes de confirmar um carrinho. A disponibilidade da voz de Pam e Jonas depende das vozes instaladas no aparelho. O carrinho virtual não realiza compras. Na versão 0.9.49, evite por enquanto a aba Ajuda → Comando de Voz: identificamos uma falha de abertura que será corrigida na próxima versão."
+      }
     }
   ]
 }
