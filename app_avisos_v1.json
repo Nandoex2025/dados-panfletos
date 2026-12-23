@@ -61,7 +61,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ANDROID0949",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 1,
       "cidade": "*",
@@ -75,6 +75,24 @@
       "detalhes": {
         "titulo": "Dicas para testar o assistente",
         "texto": "Abra a Central de Acessibilidade pelo ícone ao lado do microfone do rodapé e ative o assistente quando desejar. Experimente «Estou no Amigão», «Qual o melhor preço histórico de coxão mole?» ou «Me ajude a montar uma lista». Confira as condições e quantidades antes de confirmar um carrinho. A disponibilidade da voz de Pam e Jonas depende das vozes instaladas no aparelho. O carrinho virtual não realiza compras. Na versão 0.9.49, evite por enquanto a aba Ajuda → Comando de Voz: identificamos uma falha de abertura que será corrigida na próxima versão."
+      }
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0950",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 1,
+      "cidade": "*",
+      "titulo": "Atualização Android 0.9.50",
+      "texto": "A nova versão de teste do Panfletos 3L para Android está disponível! Atualize pelo link abaixo ou pela tela de compartilhamento.\n\n• Corrigimos a abertura de Ajuda → Comando de Voz e deixamos a cartilha mais leve.\n• O botão Desligar assistente ganhou destaque.\n• Escolha e ouça as vozes locais disponíveis para Pam e Jonas na Central de Acessibilidade.\n• As sugestões de economia explicam quando não é possível reduzir a quantidade de lojas.\n• O aviso de atualização do APK foi aprimorado.\n\nQuem tem Android 0.9.45 ou posterior assinado com a chave atual pode atualizar por cima. Quem ainda usa a antiga 0.9.44 deve salvar os dados locais antes de reinstalar. Caso já esteja na 0.9.50, não baixe novamente.\n\nPara iPhone, acompanhe o TestFlight: https://testflight.apple.com/join/277s53Tu. O APK é somente Android.\n\nToque em OK para confirmar.",
+      "url": "https://drive.google.com/file/d/1GHIeqdRxQOoV4ulkQVd2mKc_CzPBv9zO/view",
+      "rotulo_url": "Baixar APK Android 0.9.50",
+      "inicio": "2026-12-23T08:07:00.000Z",
+      "publicado_em": "2026-12-23T08:07:00.000Z",
+      "expira": "2026-12-30T08:07:00.000Z",
+      "detalhes": {
+        "titulo": "Dicas de utilização",
+        "texto": "Use o microfone do rodapé ou a Central de Acessibilidade para conversar com Pam ou Jonas. Experimente «Estou no Amigão», «Me ajude a montar uma lista», «Qual o melhor preço histórico de coxão mole?» ou «Encontre ofertas de sabão em pó». Na Central, selecione Escolher vozes do aparelho para ouvir e escolher as vozes disponíveis. A disponibilidade depende do aparelho. A segunda opção de economia busca o menor preço preservando produtos e marcas; a quarta procura menos lojas preservando os produtos e marcas, mesmo que custe mais. Podem coincidir se não houver oportunidade de reduzir lojas. Confira condições e quantidades antes de confirmar trocas; carrinho virtual não realiza compras."
       }
     }
   ]
