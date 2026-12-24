@@ -79,7 +79,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ANDROID0950",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 1,
       "cidade": "*",
@@ -93,6 +93,24 @@
       "detalhes": {
         "titulo": "Dicas de utilização",
         "texto": "Use o microfone do rodapé ou a Central de Acessibilidade para conversar com Pam ou Jonas. Experimente «Estou no Amigão», «Me ajude a montar uma lista», «Qual o melhor preço histórico de coxão mole?» ou «Encontre ofertas de sabão em pó». Na Central, selecione Escolher vozes do aparelho para ouvir e escolher as vozes disponíveis. A disponibilidade depende do aparelho. A segunda opção de economia busca o menor preço preservando produtos e marcas; a quarta procura menos lojas preservando os produtos e marcas, mesmo que custe mais. Podem coincidir se não houver oportunidade de reduzir lojas. Confira condições e quantidades antes de confirmar trocas; carrinho virtual não realiza compras."
+      }
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0951-IOS45",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 1,
+      "cidade": "*",
+      "titulo": "Novas versões de teste disponíveis",
+      "texto": "Chegaram as novas versões do Panfletos 3L: Android 0.9.51 e iPhone Build 45.\n\n• Ajustes nas cores dos botões Marca e Preço/Qtd ao ativar e desativar filtros.\n• Contorno do botão Lista Ativa respeitando a configuração do tema.\n• Avisos curtos mais compactos, sem espaço vazio desnecessário.\n• Melhor identificação e seleção das vozes de Pam e Jonas. Quando não existir uma voz masculina compatível, o app informa em vez de usar uma voz feminina para Jonas.\n• Três temas alternativos gratuitos em destaque, além do tema padrão.\n\nAndroid: use o botão abaixo ou o link da tela de compartilhamento. Quem já usa a assinatura atual, desde a versão 0.9.45, pode atualizar por cima, sem desinstalar. Quem utiliza a antiga 0.9.44 deve salvar o que precisar antes da reinstalação única.\n\nNo iPhone, atualize pelo TestFlight: https://testflight.apple.com/join/277s53Tu. O APK é somente para Android.\n\nToque em OK para confirmar a leitura.",
+      "url": "https://drive.google.com/file/d/1yRd_pXIzJBotEgy38EoQr2ljvmUi8emJ/view",
+      "rotulo_url": "Baixar APK Android 0.9.51",
+      "inicio": "2026-12-24T14:56:39.624Z",
+      "publicado_em": "2026-12-24T14:56:39.624Z",
+      "expira": "2026-12-31T14:56:39.624Z",
+      "detalhes": {
+        "titulo": "Dicas para os novos testes",
+        "texto": "Abra a Central de Acessibilidade pelo ícone ao lado do microfone de rodapé. Ative a assistência quando desejar e escolha a voz disponível no seu aparelho. Experimente «Encontre ofertas de sabão em pó», «Estou no Amigão», «Qual o melhor preço histórico de coxão mole?» ou «Me ajude a montar uma lista». Teste a alternância dos filtros Marca e Preço/Qtd nos diferentes temas. Na tela de temas, os três alternativos liberados para todos estão em destaque; o tema padrão continua disponível. Confira as condições das ofertas antes de montar carrinhos; o carrinho virtual não realiza compras."
       }
     }
   ]
