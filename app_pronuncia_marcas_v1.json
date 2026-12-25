@@ -1,0 +1,444 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "marcas": [
+    {
+      "marca": "3 CORAÇÕES",
+      "fala": "Três Corações",
+      "aliases": [
+        "3 Corações",
+        "3 CORACOES"
+      ]
+    },
+    {
+      "marca": "51",
+      "fala": "Cinquenta e um",
+      "aliases": []
+    },
+    {
+      "marca": "88",
+      "fala": "Oitenta e oito",
+      "aliases": []
+    },
+    {
+      "marca": "Adega de Borba",
+      "fala": "Adega de Borba",
+      "aliases": []
+    },
+    {
+      "marca": "ALPES",
+      "fala": "Alpes",
+      "aliases": []
+    },
+    {
+      "marca": "ALPINO",
+      "fala": "Alpino",
+      "aliases": []
+    },
+    {
+      "marca": "AMANDITA",
+      "fala": "Amandita",
+      "aliases": []
+    },
+    {
+      "marca": "AMÉLIA",
+      "fala": "Amélia",
+      "aliases": [
+        "AMELIA",
+        "Amélia"
+      ]
+    },
+    {
+      "marca": "Amigão",
+      "fala": "Amigão",
+      "aliases": [
+        "AMIGAO"
+      ]
+    },
+    {
+      "marca": "ANDORINHA",
+      "fala": "Andorinha",
+      "aliases": [
+        "Andorinha"
+      ]
+    },
+    {
+      "marca": "Anglo",
+      "fala": "Anglo",
+      "aliases": [
+        "ANGLO"
+      ]
+    },
+    {
+      "marca": "ANTARCTICA",
+      "fala": "Antártica",
+      "aliases": [
+        "Antarctica"
+      ]
+    },
+    {
+      "marca": "AQUARELA",
+      "fala": "Aquarela",
+      "aliases": [
+        "Aquarela"
+      ]
+    },
+    {
+      "marca": "AQUARELLA",
+      "fala": "Aquarela",
+      "aliases": []
+    },
+    {
+      "marca": "AR AGRADÁVEL",
+      "fala": "Ar agradável",
+      "aliases": [
+        "AR AGRADAVEL"
+      ]
+    },
+    {
+      "marca": "AURORA",
+      "fala": "Aurora",
+      "aliases": [
+        "Aurora"
+      ]
+    },
+    {
+      "marca": "BATAVO",
+      "fala": "Batavo",
+      "aliases": [
+        "Batavo"
+      ]
+    },
+    {
+      "marca": "BAUDUCCO",
+      "fala": "Baudúco",
+      "aliases": [
+        "Bauducco"
+      ]
+    },
+    {
+      "marca": "BELLO",
+      "fala": "Belo",
+      "aliases": [
+        "Bello"
+      ]
+    },
+    {
+      "marca": "BRAHMA",
+      "fala": "Brama",
+      "aliases": [
+        "Brahma"
+      ]
+    },
+    {
+      "marca": "CAMIL",
+      "fala": "Camil",
+      "aliases": [
+        "Camil"
+      ]
+    },
+    {
+      "marca": "CAROLINA",
+      "fala": "Carolina",
+      "aliases": [
+        "Carolina"
+      ]
+    },
+    {
+      "marca": "CEPÊRA",
+      "fala": "Cepêra",
+      "aliases": [
+        "Cepera",
+        "CEPERA",
+        "Cepêra"
+      ]
+    },
+    {
+      "marca": "COCA-COLA",
+      "fala": "Coca Cola",
+      "aliases": [
+        "Coca-Cola",
+        "COCA COLA"
+      ]
+    },
+    {
+      "marca": "COPACOL",
+      "fala": "Copacol",
+      "aliases": [
+        "Copacol"
+      ]
+    },
+    {
+      "marca": "DANONE",
+      "fala": "Danone",
+      "aliases": [
+        "Danone"
+      ]
+    },
+    {
+      "marca": "DONA BENTA",
+      "fala": "Dona Benta",
+      "aliases": [
+        "Dona Benta"
+      ]
+    },
+    {
+      "marca": "DONANA",
+      "fala": "Donana",
+      "aliases": [
+        "Donana"
+      ]
+    },
+    {
+      "marca": "FRIBOI",
+      "fala": "Friboi",
+      "aliases": [
+        "Friboi"
+      ]
+    },
+    {
+      "marca": "FRIMESA",
+      "fala": "Frimesa",
+      "aliases": [
+        "Frimesa"
+      ]
+    },
+    {
+      "marca": "FUGINI",
+      "fala": "Fugini",
+      "aliases": [
+        "Fugini"
+      ]
+    },
+    {
+      "marca": "GIRANDO SOL",
+      "fala": "Girando Sol",
+      "aliases": [
+        "Girando Sol"
+      ]
+    },
+    {
+      "marca": "GUACIRA",
+      "fala": "Guacira",
+      "aliases": [
+        "Guacira"
+      ]
+    },
+    {
+      "marca": "IMPÉRIO",
+      "fala": "Império",
+      "aliases": [
+        "Império",
+        "IMPERIO"
+      ]
+    },
+    {
+      "marca": "ITALAC",
+      "fala": "Italac",
+      "aliases": [
+        "Italac"
+      ]
+    },
+    {
+      "marca": "ITAMBÉ",
+      "fala": "Itambé",
+      "aliases": [
+        "ITAMBE",
+        "Itambé"
+      ]
+    },
+    {
+      "marca": "LACTA",
+      "fala": "Lacta",
+      "aliases": [
+        "Lacta"
+      ]
+    },
+    {
+      "marca": "LÍDER",
+      "fala": "Líder",
+      "aliases": [
+        "LIDER",
+        "Lider",
+        "Líder"
+      ]
+    },
+    {
+      "marca": "MARILAN",
+      "fala": "Marilan",
+      "aliases": [
+        "Marilan"
+      ]
+    },
+    {
+      "marca": "MINUANO",
+      "fala": "Minuano",
+      "aliases": [
+        "Minuano"
+      ]
+    },
+    {
+      "marca": "MOR",
+      "fala": "Mor",
+      "aliases": [
+        "Mor"
+      ]
+    },
+    {
+      "marca": "NESCAU",
+      "fala": "Nescau",
+      "aliases": [
+        "Nescau"
+      ]
+    },
+    {
+      "marca": "NESTLÉ",
+      "fala": "Nestlé",
+      "aliases": [
+        "NESTLE",
+        "Nestlé"
+      ]
+    },
+    {
+      "marca": "NIDA",
+      "fala": "Nida",
+      "aliases": [
+        "Nida"
+      ]
+    },
+    {
+      "marca": "OMO",
+      "fala": "Ômo",
+      "aliases": [
+        "Omo"
+      ]
+    },
+    {
+      "marca": "PERDIGÃO",
+      "fala": "Perdigão",
+      "aliases": [
+        "Perdigão",
+        "PERDIGAO"
+      ]
+    },
+    {
+      "marca": "PIONEIRO",
+      "fala": "Pioneiro",
+      "aliases": [
+        "Pioneiro"
+      ]
+    },
+    {
+      "marca": "PIRACANJUBA",
+      "fala": "Piracanjuba",
+      "aliases": [
+        "Piracanjuba"
+      ]
+    },
+    {
+      "marca": "PREDILECTA",
+      "fala": "Predileta",
+      "aliases": [
+        "Predilecta"
+      ]
+    },
+    {
+      "marca": "PROENÇA",
+      "fala": "Proença",
+      "aliases": [
+        "PROENCA",
+        "Proença"
+      ]
+    },
+    {
+      "marca": "QUERO",
+      "fala": "Quero",
+      "aliases": [
+        "Quero"
+      ]
+    },
+    {
+      "marca": "RESERVA",
+      "fala": "Reserva",
+      "aliases": [
+        "Reserva"
+      ]
+    },
+    {
+      "marca": "REZENDE",
+      "fala": "Rezende",
+      "aliases": [
+        "Rezende"
+      ]
+    },
+    {
+      "marca": "SABORES",
+      "fala": "Sabores",
+      "aliases": []
+    },
+    {
+      "marca": "SADIA",
+      "fala": "Sadia",
+      "aliases": [
+        "Sadia"
+      ]
+    },
+    {
+      "marca": "SEARA",
+      "fala": "Seara",
+      "aliases": [
+        "Seara"
+      ]
+    },
+    {
+      "marca": "SEDA",
+      "fala": "Seda",
+      "aliases": [
+        "Seda"
+      ]
+    },
+    {
+      "marca": "SIAMAR",
+      "fala": "Siamar",
+      "aliases": [
+        "Siamar"
+      ]
+    },
+    {
+      "marca": "SKOL",
+      "fala": "Skol",
+      "aliases": [
+        "Skol"
+      ]
+    },
+    {
+      "marca": "SOL",
+      "fala": "Sol",
+      "aliases": [
+        "Sol"
+      ]
+    },
+    {
+      "marca": "UAU",
+      "fala": "Uau",
+      "aliases": [
+        "Uau"
+      ]
+    },
+    {
+      "marca": "VIGOR",
+      "fala": "Vigor",
+      "aliases": [
+        "Vigor"
+      ]
+    },
+    {
+      "marca": "YPÊ",
+      "fala": "Ipê",
+      "aliases": [
+        "YPE",
+        "Ypê"
+      ]
+    }
+  ]
+}

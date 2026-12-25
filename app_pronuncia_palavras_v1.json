@@ -1,0 +1,86 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "palavras": [
+    {
+      "palavra": "coco",
+      "fala": "côco"
+    },
+    {
+      "palavra": "cocos",
+      "fala": "côcos"
+    },
+    {
+      "palavra": "ovo",
+      "fala": "ôvo"
+    },
+    {
+      "palavra": "ovos",
+      "fala": "óvos"
+    },
+    {
+      "palavra": "porco",
+      "fala": "pôrco"
+    },
+    {
+      "palavra": "porcos",
+      "fala": "pórcos"
+    },
+    {
+      "palavra": "osso",
+      "fala": "ôsso"
+    },
+    {
+      "palavra": "ossos",
+      "fala": "óssos"
+    },
+    {
+      "palavra": "forno",
+      "fala": "fôrno"
+    },
+    {
+      "palavra": "fornos",
+      "fala": "fórnos"
+    },
+    {
+      "palavra": "bolo",
+      "fala": "bôlo"
+    },
+    {
+      "palavra": "bolos",
+      "fala": "bôlos"
+    },
+    {
+      "palavra": "almoço",
+      "fala": "almôço"
+    },
+    {
+      "palavra": "almoços",
+      "fala": "almôços"
+    },
+    {
+      "palavra": "rolo",
+      "fala": "rôlo"
+    },
+    {
+      "palavra": "rolos",
+      "fala": "rôlos"
+    },
+    {
+      "palavra": "tijolo",
+      "fala": "tijôlo"
+    },
+    {
+      "palavra": "tijolos",
+      "fala": "tijólos"
+    },
+    {
+      "palavra": "peça",
+      "fala": "péssa"
+    },
+    {
+      "palavra": "peças",
+      "fala": "péssas"
+    }
+  ]
+}

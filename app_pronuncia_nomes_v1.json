@@ -1,0 +1,171 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "nomes": [
+    {
+      "tipo": "LOJA",
+      "nome": "Amigão",
+      "fala": "Amigão"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Nova Estrela",
+      "fala": "Nova Estrela"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Thomé",
+      "fala": "Tomé"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Proença Supermercados",
+      "fala": "Proença Supermercados"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Mercado Jordão",
+      "fala": "Mercado Jordão"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Lopes Frios",
+      "fala": "Lopes Frios"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Bom Vizinho",
+      "fala": "Bom Vizinho"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Atacadão",
+      "fala": "Atacadão"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Atacadão Três Lagoas",
+      "fala": "Atacadão Três Lagoas"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Leão Galeria da Carne",
+      "fala": "Leão Galeria da Carne"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Empório Dular",
+      "fala": "Empório Dular"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Mercado Camargo",
+      "fala": "Mercado Camargo"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Supermercado Novo Dia",
+      "fala": "Supermercado Novo Dia"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Mercado e Açougue Maná",
+      "fala": "Mercado e Açougue Maná"
+    },
+    {
+      "tipo": "LOJA",
+      "nome": "Mercado Ideal",
+      "fala": "Mercado Ideal"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "BATATA PALITO",
+      "fala": "Batata palito"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "ALHO",
+      "fala": "Alho"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "MAMÃO",
+      "fala": "Mamão"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "LARANJA",
+      "fala": "Laranja"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "BANANA NANICA",
+      "fala": "Banana nanica"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "TOMATE",
+      "fala": "Tomate"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "CENOURA",
+      "fala": "Cenoura"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "CEBOLA",
+      "fala": "Cebola"
+    },
+    {
+      "tipo": "PRODUTO_COMERCIAL",
+      "nome": "BATATA",
+      "fala": "Batata"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "BATATA PALITO CONGELADA",
+      "fala": "Batata palito congelada"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "ALHO",
+      "fala": "Alho"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "MAMÃO",
+      "fala": "Mamão"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "LARANJA",
+      "fala": "Laranja"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "BANANA NANICA",
+      "fala": "Banana nanica"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "TOMATE",
+      "fala": "Tomate"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "CENOURA",
+      "fala": "Cenoura"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "CEBOLA",
+      "fala": "Cebola"
+    },
+    {
+      "tipo": "PRODUTO_HARMONIZADO",
+      "nome": "BATATA",
+      "fala": "Batata"
+    }
+  ]
+}
