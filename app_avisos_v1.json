@@ -115,7 +115,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ANDROID0952-IOS46",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 1,
       "cidade": "*",
@@ -130,6 +130,24 @@
       "inicio": "2026-12-24T19:15:57.026Z",
       "publicado_em": "2026-12-24T19:15:57.026Z",
       "expira": "2026-12-31T19:15:57.026Z"
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0953-IOS47",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 1,
+      "cidade": "*",
+      "titulo": "Novas versões de teste disponíveis",
+      "texto": "Chegaram as novas versões do Panfletos 3L: Android 0.9.53 e iPhone Build 47.\n\n• Pam e Jonas agora têm diálogos mais curtos e objetivos, com menos interrupções e confirmações desnecessárias.\n• O modo Auxiliar espera ser chamado; o modo Proativo é opcional.\n• A leitura de ofertas ficou mais natural: preço comum, abreviações, palavras, nomes de lojas e produtos e pronúncia de marcas.\n• Troque de tema pelo nome com uma confirmação direta.\n• Botões Fechar mais compactos, inclusive no visualizador de panfletos.\n• Continuam disponíveis os filtros combinados por voz, listas, favoritos, comparação por quantidade, leitura dos encartes, sugestões e prévias de temas.\n\nAndroid: atualize pelo botão abaixo ou pela tela de compartilhamento. Quem usa a assinatura atual desde a versão 0.9.45 pode atualizar por cima; quem mantém a versão antiga 0.9.44 deve salvar os dados locais antes da reinstalação única.\n\nNo iPhone, atualize pelo TestFlight: https://testflight.apple.com/join/277s53Tu. O APK é somente Android.\n\nToque em Ver detalhes para conhecer as novidades ou em OK para confirmar a leitura.",
+      "rotulo_url": "Baixar APK Android 0.9.53",
+      "detalhes": {
+        "titulo": "Melhorias e dicas de uso",
+        "texto": "1. O assistente se apresenta de forma breve e permanece desligado. Diga “Oi, Pam” ou “Oi, Jonas” pelo microfone do rodapé, ou toque no ícone de assistência, para iniciar no modo Auxiliar quando estiver desligado. No Android, a ativação por nome sem tocar depende da opção de ativação por nome e da permissão do microfone. No iPhone, use o microfone do rodapé.\n\n2. Diga “Ativar assistente” para escolher Auxiliar ou Proativo. Auxiliar espera ser chamado. Proativo pode sugerir ações. Chamar Pam ou Jonas não altera um modo já ativo. Diga “Pare” ou “Chega” pelo microfone para interromper e desligar.\n\n3. Diga “Açougue do Amigão”, “Favoritos no Amigão”, “Adicione Amigão e Proença”, “Retire Nova Estrela”, “Todas as lojas”, “Mostrar todos” ou “Preço por quilo”. A seleção manual e por voz permanece sincronizada. Quando a assistente perguntar “Quer que eu leia as ofertas?”, diga Sim ou Não. Entre os blocos de três produtos, diga Continue quando ouvir “Continuo?”.\n\n4. Diga “Panfleto Amigão”, escolha uma página e, se houver ofertas vinculadas, peça para ouvir as ofertas daquela página. Experimente “Mostrar detalhes”, “Ver mais”, “Escolher produtos” ou “Abrir tela”.\n\n5. As palavras e nomes comerciais são falados de modo mais natural, com dicionários de pronúncia atualizáveis. MÁX. significa máximo; MÍN. indica compra a partir de em condições de quantidade. Ofertas comuns são anunciadas como preço comum. As condições, valores e nomes exibidos continuam os mesmos; a voz evita soletrar marcas difíceis.\n\n6. Diga “Mar de Prússia” ou outro tema disponível e confirme a troca. Para explorar opções, diga “Ver temas”. Continuam três temas alternativos gratuitos além do padrão.\n\n7. Experimente “Me ajude a montar uma lista”, “Estou no Amigão” e “Qual o melhor preço histórico de coxão mole?”. Consulte Ajuda e a Central de Acessibilidade.\n\nConfira sempre as ofertas e suas condições na tela antes de comprar. O carrinho virtual não realiza compras."
+      },
+      "url": "https://drive.google.com/file/d/1fzWkvv11Q7osttkahuihJv7UYJ20_yx9/view",
+      "publicado_em": "2026-12-25T02:44:36.467Z",
+      "inicio": "2026-12-25T02:44:36.467Z",
+      "expira": "2027-01-01T02:44:36.467Z"
     }
   ]
 }
