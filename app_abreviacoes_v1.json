@@ -1,0 +1,72 @@
+{
+  "versao": 1,
+  "revisao": 1,
+  "abreviacoes": [
+    {
+      "sigla": "MÁX",
+      "singular": "máximo",
+      "plural": "máximo",
+      "contexto": "limite_max"
+    },
+    {
+      "sigla": "MAX",
+      "singular": "máximo",
+      "plural": "máximo",
+      "contexto": "limite_max"
+    },
+    {
+      "sigla": "MÍN",
+      "singular": "mínimo",
+      "plural": "mínimo",
+      "contexto": "limite_min"
+    },
+    {
+      "sigla": "MIN",
+      "singular": "mínimo",
+      "plural": "mínimo",
+      "contexto": "limite_min"
+    },
+    {
+      "sigla": "PÇ",
+      "singular": "peça",
+      "plural": "peças",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "PÇA",
+      "singular": "peça",
+      "plural": "peças",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "PCT",
+      "singular": "pacote",
+      "plural": "pacotes",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "PCTE",
+      "singular": "pacote",
+      "plural": "pacotes",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "BDJ",
+      "singular": "bandeja",
+      "plural": "bandejas",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "BAN",
+      "singular": "bandeja",
+      "plural": "bandejas",
+      "contexto": "quantidade"
+    },
+    {
+      "sigla": "BAND",
+      "singular": "bandeja",
+      "plural": "bandejas",
+      "contexto": "quantidade"
+    }
+  ]
+}
