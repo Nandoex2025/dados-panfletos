@@ -75,15 +75,15 @@
       "croqui.lista-ativa-inativo-fundo": "#4ED4CE",
       "croqui.busca": "#E6F7F2",
       "croqui.economia": "#8D51EB",
-      "croqui.rodape-icone-ativo": "#8FD3FF",
+      "croqui.rodape-icone-ativo": "#9EE847",
       "croqui.economia-contorno": "#E6F7F2",
       "croqui.economia-neutro": "#9E2C05",
       "croqui.botao-menus-ativo-fundo": "#FFDE4E",
-      "croqui.ofertas": "#E6F7F2",
+      "croqui.ofertas": "#FAFAF7",
       "croqui.botao-listas-texto": "#273F55",
       "croqui.botao-menus-ativo-texto": "#273F55",
-      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#9B6232",
-      "croqui.contorno": "#9B6232",
+      "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#4A2A77",
+      "croqui.contorno": "#4A2A77",
       "croqui.popup-botao-positivo-fundo": "#4ED4CE",
       "croqui.popup-botao-negativo-fundo": "#E6F7F2",
       "croqui.popup-botao-unico-fundo": "#E6F7F2"
@@ -205,7 +205,11 @@
       "croqui.marca-inativo-contorno": "#739AAC",
       "croqui.botao-menus-ativo-contorno": "#15243A",
       "croqui.preco-qtd-inativo-contorno": "#739AAC",
-      "croqui.botao-menus-inativo-fundo": "#85CFFA"
+      "croqui.botao-menus-inativo-fundo": "#85CFFA",
+      "croqui.rodape-icone-inativo": "#A0D19F",
+      "croqui.pra-voce-inativo-fundo": "#D5D7EB",
+      "croqui.rodape-icone-ativo": "#A7E87D",
+      "croqui.favoritos-inativo-fundo": "#D5D7EB"
     },
     "croqui-a10": {
       "croqui.pra-voce-ativo-fundo": "#A7E87D",
@@ -276,9 +280,9 @@
       "croqui.marca-ativo-fundo": "#9E1505",
       "croqui.preco-qtd-ativo-fundo": "#9E1505",
       "croqui.favoritos-inativo-fundo": "#BFF1E7",
-      "croqui.botao-listas-fundo": "#854D6F",
+      "croqui.botao-listas-fundo": "#D9D2DD",
       "croqui.favoritos-ativo-fundo": "#5CE5DC",
-      "croqui.botao-menus-inativo-fundo": "#854D6F",
+      "croqui.botao-menus-inativo-fundo": "#D9D2DD",
       "croqui.categoria-fundo": "#E6F7F2",
       "croqui.busca": "#E6F7F2",
       "croqui.economia": "#BFF1E7",
@@ -287,7 +291,8 @@
       "croqui.marca-inativo-contorno": "#D9D2DD",
       "croqui.categoria-contorno": "#402136",
       "croqui.preco-qtd-inativo-contorno": "#D9D2DD",
-      "croqui.busca-contorno": "#402136"
+      "croqui.busca-contorno": "#402136",
+      "croqui.ofertas": "#FAFAF7"
     },
     "croqui-a07": {
       "croqui.marca-ativo-fundo": "#9BF264",
