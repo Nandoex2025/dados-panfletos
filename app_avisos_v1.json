@@ -133,7 +133,7 @@
     },
     {
       "id": "NDX-NOVIDADES-ANDROID0953-IOS47",
-      "ativo": true,
+      "ativo": false,
       "tipo": "COMUNICADO",
       "ordem": 1,
       "cidade": "*",
@@ -156,10 +156,28 @@
       "ordem": 0,
       "cidade": "*",
       "titulo": "Feliz Natal!",
-      "texto": "​ Que a magia do Natal renove a esperança, fortaleça os laços de amor e traga paz, saúde e alegria ao seu lar. Que cada novo dia seja uma oportunidade de recomeçar, sonhar e acreditar em dias melhores.\n\n​ Estou muito feliz por ter você conosco neste momento tão especial de pré-lançamento do Panfletos 3L. Sua participação faz parte da nossa história e nos inspira a construir um aplicativo cada vez melhor, feito para facilitar o seu dia a dia.\n\n​ Receba meu carinho e meus votos de um Natal abençoado para você e toda a sua família!\n\n​ Com gratidão,\n\nFernando\nPanfletos 3L\nNDX Soluções Digitais",
+      "texto": "​  Olá!\n\n​  Que a magia do Natal renove a esperança, fortaleça os laços de amor e traga paz, saúde e alegria ao seu lar. Que cada novo dia seja uma oportunidade de recomeçar, sonhar e acreditar em dias melhores.\n\n​  Estou muito feliz por ter você conosco neste momento tão especial de pré-lançamento do Panfletos 3L. Sua participação faz parte da nossa história e nos inspira a construir um aplicativo cada vez melhor, feito para facilitar o seu dia a dia.\n\n​  Receba meu carinho e meus votos de um Natal abençoado para você e toda a sua família!\n\n​  Com gratidão,\n\nFernando Nascimento\nPanfletos 3L\nNDX Soluções Digitais",
       "inicio": "2026-12-25T03:01:42.463Z",
       "publicado_em": "2026-12-25T03:01:42.463Z",
       "expira": "2026-12-27T04:00:00.000Z"
+    },
+    {
+      "id": "NDX-NOVIDADES-ANDROID0954-IOS48",
+      "ativo": true,
+      "tipo": "COMUNICADO",
+      "ordem": 1,
+      "cidade": "*",
+      "titulo": "Novas versões de teste disponíveis",
+      "texto": "​  Olá!\n\n​  Chegaram as novas versões de teste: Android 0.9.54 e iPhone Build 48.\n\n​  Agora você pode pedir à Pam ou ao Jonas: “O que comprar hoje?”, “Alguma sugestão de compra?” ou “Crie uma lista com ofertas dos meus favoritos”. O assistente consulta as suas listas e ofertas vigentes. Você também pode indicar uma loja ou pedir as melhores ofertas.\n\n​  Ao criar listas, confira os produtos antes de acrescentar ou substituir itens. Nada será substituído sem sua confirmação.\n\n​  Ajustamos as cores dos temas, os botões de preço e os contornos. Corrigimos a restauração do login para preservar a sessão em falhas temporárias. Os comunicados podem saudar você pelo nome cadastrado se estiver logado.\n\n​  Android: quem usa a assinatura atual desde 0.9.45 pode atualizar por cima, sem desinstalar. Use o botão abaixo ou a tela de compartilhamento. iPhone: atualize pelo TestFlight.\n\n​  Obrigado por participar deste pré-lançamento!\n\n​  Com gratidão,\n\nFernando Nascimento\nPanfletos 3L\nNDX Soluções Digitais",
+      "rotulo_url": "Baixar APK (somente Android)",
+      "url": "https://drive.google.com/file/d/1NEu4iwUg-KnXsK5Hc54YSgwFMW6Ogghp/view",
+      "detalhes": {
+        "titulo": "Novidades e comandos de voz",
+        "texto": "​  Experimente estes comandos de voz pelo microfone do rodapé:\n\n​  “Monte uma lista” — escolha o tipo e a origem dos itens, por voz ou toque.\n\n​  “Crie uma lista rápida com as melhores ofertas da lista ativa” — confira os produtos e confirme a substituição se a lista já estiver preenchida.\n\n​  “Crie uma lista com ofertas do Amigão considerando a lista Churrasco” — combine loja, lista e ofertas vigentes.\n\n​  “O que comprar hoje?” ou “Alguma sugestão de compra?” — o assistente reúne ofertas vigentes dos produtos das suas listas, favoritos e lista rápida, e mostra o resultado na tela, sem alterar suas listas nem seu carrinho.\n\n​  “O que comprar no Amigão?” — veja ofertas da loja, as melhores ou sugestões de lista. As lojas dependem da cidade selecionada.\n\n​  Continue usando comandos de filtros combinados, histórico, leitura de encartes e troca de temas. Consulte Ajuda e Comandos de voz na Central de Acessibilidade.\n\n​  O modo Auxiliar espera ser chamado; Proativo é opcional. Confira preços e condições das ofertas antes de comprar.\n\n​  Android 0.9.45 ou posterior com a assinatura atual: instale diretamente. Para versão 0.9.44 com assinatura antiga, salve seus dados antes da reinstalação única.\n\n​  iPhone: https://testflight.apple.com/join/277s53Tu"
+      },
+      "publicado_em": "2026-12-26T17:05:57.882Z",
+      "inicio": "2026-12-26T17:05:57.882Z",
+      "expira": "2027-01-02T17:05:57.882Z"
     }
   ]
 }
