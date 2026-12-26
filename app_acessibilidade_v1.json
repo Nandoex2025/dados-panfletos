@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "revisao": 2,
+  "revisao": 3,
   "dialogos": [
     {
       "id": "MOSTRAR_OFERTAS",
@@ -147,62 +147,6 @@
       "titulo": "Abrir ajuda de voz",
       "exemplo": "Ajuda de voz",
       "descricao": "Mostra exemplos para consultar ofertas e filtros no seu ritmo."
-    },
-    {
-      "id": "MONTAR_LISTA_OFERTAS",
-      "ativo": true,
-      "titulo": "Montar uma lista",
-      "exemplo": "Monte uma lista / Faça uma lista / Quero preparar uma lista",
-      "descricao": "Escolha Lista personalizada, Lista Rápida ou Favoritos. Se faltar a origem, escolha quais produtos ou lista usar."
-    },
-    {
-      "id": "LISTA_OFERTAS_DAS_LISTAS",
-      "ativo": true,
-      "titulo": "Usar produtos das minhas listas",
-      "exemplo": "Crie uma lista com ofertas dos meus favoritos / das minhas listas",
-      "descricao": "Usa os produtos das listas indicadas e as ofertas vigentes do catálogo local."
-    },
-    {
-      "id": "LISTA_OFERTAS_LOJA",
-      "ativo": true,
-      "titulo": "Criar lista de uma loja",
-      "exemplo": "Crie uma lista com ofertas do Amigão considerando a lista Churrasco",
-      "descricao": "Usa o nome da lista e a loja informada. Se faltar informação, o assistente pergunta."
-    },
-    {
-      "id": "LISTA_RAPIDA_ATIVA",
-      "ativo": true,
-      "titulo": "Criar Lista Rápida",
-      "exemplo": "Crie uma lista rápida de produtos da lista ativa no Nova Estrela / com as melhores ofertas",
-      "descricao": "A Lista Rápida guarda produtos harmonizados. Quando informado, o filtro da loja ou dos melhores preços é aplicado após confirmação."
-    },
-    {
-      "id": "LISTA_CONFIRMAR",
-      "ativo": true,
-      "titulo": "Revisar e ativar lista",
-      "exemplo": "Ver Lista / Adicionar novos itens / Substituir lista / Ativar na tela",
-      "descricao": "Confira a lista existente e os produtos encontrados. Cancelar antes de confirmar não grava nada. Só ativa filtros ao aceitar."
-    },
-    {
-      "id": "O_QUE_COMPRAR_LOJA",
-      "ativo": true,
-      "titulo": "Consultar uma loja",
-      "exemplo": "O que comprar no Amigão? / O que compensa comprar no Amigão? / Me sugira o que comprar no Amigão",
-      "descricao": "Mostra melhores ofertas, todas as ofertas ou monta uma lista a partir dos produtos de suas listas. Se a lista estiver identificada, cita seu nome ou número."
-    },
-    {
-      "id": "SUGESTAO_COMPRA_LISTAS",
-      "ativo": true,
-      "titulo": "Sugestões de compra para mim",
-      "exemplo": "O que comprar hoje? / Alguma sugestão de compra? / O que você me recomenda comprar? / Tem alguma oferta para mim? / Mostre ofertas dos meus produtos",
-      "descricao": "Consulta as seis listas personalizadas, Favoritos e Lista Rápida; reúne apenas ofertas vigentes sem repetir a mesma oferta e ativa Pra Você na tela. Não altera listas ou carrinho."
-    },
-    {
-      "id": "SUGESTAO_COMPRA_LOJA",
-      "ativo": true,
-      "titulo": "Sugestões de compra em uma loja",
-      "exemplo": "Sugestões de compra no Amigão / Dicas de compra no Nova Estrela / Me recomende produtos em oferta",
-      "descricao": "Aplica o filtro da loja mencionada sobre os produtos de todas as suas listas. Se quiser voltar, desative Pra Você ou diga Limpar filtros."
     }
   ]
 }
