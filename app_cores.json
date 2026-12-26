@@ -56,7 +56,15 @@
       "croqui.botao-menus-inativo-texto": "#143366",
       "kv.mdboxlayout.mdgridlayout-grid-filtros.longpressbutton-btn-lista-ativa.color.rgba.base": "#143366",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#143366",
-      "croqui.contorno": "#143366"
+      "croqui.contorno": "#143366",
+      "croqui.carrinho-texto": "#F0E4EC",
+      "croqui.carrinho-contorno": "#143366",
+      "croqui.carrinho-neutro": "#64DEFF",
+      "croqui.carrinho-neutro-contorno": "#143366",
+      "croqui.preco": "#94E8FF",
+      "croqui.carrinho": "#9EEC46",
+      "croqui.filtro": "#55DDC9",
+      "croqui.no-carrinho": "#9EEC46"
     },
     "croqui-a16": {
       "croqui.marca-inativo-fundo": "#4ED4CE",
@@ -86,7 +94,15 @@
       "croqui.contorno": "#4A2A77",
       "croqui.popup-botao-positivo-fundo": "#4ED4CE",
       "croqui.popup-botao-negativo-fundo": "#E6F7F2",
-      "croqui.popup-botao-unico-fundo": "#E6F7F2"
+      "croqui.popup-botao-unico-fundo": "#E6F7F2",
+      "croqui.pessoal": "#FFFFFF",
+      "croqui.preco": "#E6F7F2",
+      "croqui.no-carrinho": "#9BF264",
+      "croqui.carrinho": "#9BF264",
+      "croqui.filtro": "#4ED4CE",
+      "croqui.carrinho-neutro": "#9BF264",
+      "croqui.carrinho-neutro-contorno": "#E6F7F2",
+      "croqui.carrinho-neutro-texto": "#4A2A77"
     },
     "croqui-a17": {
       "croqui.marca-ativo-fundo": "#FFE942",
@@ -116,7 +132,13 @@
       "croqui.contorno": "#5C525C",
       "croqui.popup-botao-positivo-fundo": "#FFDA33",
       "croqui.popup-botao-negativo-fundo": "#E7D7B8",
-      "croqui.popup-botao-unico-fundo": "#EBE7D2"
+      "croqui.popup-botao-unico-fundo": "#EBE7D2",
+      "croqui.no-carrinho": "#FFEDA5",
+      "croqui.carrinho": "#FFEDA5",
+      "croqui.carrinho-neutro-contorno": "#FFF9EE",
+      "croqui.preco": "#B9A370",
+      "croqui.carrinho-contorno": "#5C525C",
+      "croqui.carrinho-neutro": "#FFF9EE"
     },
     "croqui-a13": {
       "croqui.lista-ativa-ativo-fundo": "#E7E4E4",
@@ -130,7 +152,11 @@
       "croqui.economia-neutro": "#EEF7EB",
       "croqui.economia-contorno": "#253F7B",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDE1A3",
-      "croqui.contorno": "#FDE1A3"
+      "croqui.contorno": "#FDE1A3",
+      "croqui.filtro": "#F6EFF0",
+      "croqui.carrinho": "#6AEAC0",
+      "croqui.carrinho-contorno": "#253F7B",
+      "croqui.no-carrinho": "#6AEAC0"
     },
     "croqui-a08": {
       "croqui.botao-listas-fundo": "#D9D7CB",
@@ -153,7 +179,9 @@
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDEB8C",
       "croqui.contorno": "#FDEB8C",
       "croqui.popup-botao-negativo-fundo": "#E0D3D7",
-      "croqui.popup-botao-unico-fundo": "#E0D3D7"
+      "croqui.popup-botao-unico-fundo": "#E0D3D7",
+      "croqui.carrinho-contorno": "#171416",
+      "croqui.carrinho-neutro-contorno": "#171416"
     },
     "croqui-a09": {
       "croqui.rodape-icone-ativo": "#66EACF",
@@ -170,7 +198,10 @@
       "croqui.botao-menus-ativo-texto": "#FFADDC",
       "croqui.popup-botao-positivo-fundo": "#FDB0DE",
       "croqui.popup-botao-negativo-fundo": "#FFF9EE",
-      "croqui.popup-botao-unico-fundo": "#FFF9EE"
+      "croqui.popup-botao-unico-fundo": "#FFF9EE",
+      "croqui.no-carrinho": "#FFF9EE",
+      "croqui.carrinho": "#FFF9EE",
+      "croqui.pessoal": "#66EACF"
     },
     "croqui-a14": {
       "croqui.preco-qtd-ativo-fundo": "#A7E87D",
@@ -184,7 +215,8 @@
       "croqui.economia-neutro": "#EFECFE",
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#447CA8",
       "croqui.contorno": "#447CA8",
-      "main.galeriaencartescreen.atualizar-grid-miniaturas.mdcard.md-bg-color.base": "#58BDF8"
+      "main.galeriaencartescreen.atualizar-grid-miniaturas.mdcard.md-bg-color.base": "#58BDF8",
+      "croqui.linha2": "#58BDF8"
     },
     "croqui-a12": {
       "croqui.pra-voce-ativo-fundo": "#A0E778",
@@ -209,7 +241,10 @@
       "croqui.rodape-icone-inativo": "#A0D19F",
       "croqui.pra-voce-inativo-fundo": "#D5D7EB",
       "croqui.rodape-icone-ativo": "#A7E87D",
-      "croqui.favoritos-inativo-fundo": "#D5D7EB"
+      "croqui.favoritos-inativo-fundo": "#D5D7EB",
+      "croqui.pessoal": "#C2E7F4",
+      "croqui.filtro": "#C64106",
+      "croqui.carrinho-neutro-contorno": "#739AAC"
     },
     "croqui-a10": {
       "croqui.pra-voce-ativo-fundo": "#A7E87D",
@@ -233,7 +268,12 @@
       "croqui.preco-qtd-inativo-contorno": "#A8B7BF",
       "croqui.popup-botao-unico-fundo": "#EAECEF",
       "croqui.marca-inativo-contorno": "#A8B7BF",
-      "croqui.favoritos-inativo-contorno": "#A8B7BF"
+      "croqui.favoritos-inativo-contorno": "#A8B7BF",
+      "croqui.carrinho-neutro": "#F4E5FA",
+      "croqui.carrinho-neutro-contorno": "#19243A",
+      "croqui.carrinho": "#A7E87D",
+      "croqui.filtro": "#72E7CA",
+      "croqui.no-carrinho": "#A7E87D"
     },
     "croqui-a15": {
       "croqui.lista-ativa-ativo-fundo": "#F5EFE8",
@@ -270,7 +310,10 @@
       "croqui.categoria-contorno": "#4152BF",
       "croqui.pra-voce-ativo-fundo": "#54DBEE",
       "croqui.pra-voce-ativo-contorno": "#4152BF",
-      "croqui.pra-voce-inativo-contorno": "#4152BF"
+      "croqui.pra-voce-inativo-contorno": "#4152BF",
+      "croqui.carrinho": "#54DBEE",
+      "croqui.carrinho-neutro": "#FFD4DB",
+      "croqui.no-carrinho": "#54DBEE"
     },
     "croqui-a11": {
       "croqui.pra-voce-inativo-fundo": "#BFF1E7",
@@ -292,7 +335,10 @@
       "croqui.categoria-contorno": "#402136",
       "croqui.preco-qtd-inativo-contorno": "#D9D2DD",
       "croqui.busca-contorno": "#402136",
-      "croqui.ofertas": "#FAFAF7"
+      "croqui.ofertas": "#FAFAF7",
+      "croqui.carrinho-neutro": "#BFF1E7",
+      "croqui.preco": "#D9D2DD",
+      "croqui.filtro": "#7DC0D9"
     },
     "croqui-a07": {
       "croqui.marca-ativo-fundo": "#9BF264",
@@ -338,7 +384,10 @@
       "croqui.preco-qtd-inativo-contorno": "#795FA3",
       "croqui.botao-menus-inativo-contorno": "#795FA3",
       "croqui.favoritos-inativo-contorno": "#795FA3",
-      "croqui.pra-voce-ativo-contorno": "#795FA3"
+      "croqui.pra-voce-ativo-contorno": "#795FA3",
+      "croqui.no-carrinho": "#E1D0E7",
+      "croqui.carrinho": "#E1D0E7",
+      "croqui.pessoal": "#FFD2E3"
     },
     "croqui-a05": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A9E6FD",
@@ -358,7 +407,11 @@
       "croqui.economia-neutro": "#FFE566",
       "croqui.economia": "#5CE5DC",
       "croqui.categoria-fundo": "#F2D9B9",
-      "croqui.favoritos-inativo-fundo": "#F2D9B9"
+      "croqui.favoritos-inativo-fundo": "#F2D9B9",
+      "croqui.preco": "#F0E4EC",
+      "croqui.carrinho": "#FBC47C",
+      "croqui.no-carrinho": "#FBC47C",
+      "croqui.carrinho-neutro": "#D9D2DD"
     },
     "croqui-a04": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#075043",
@@ -391,7 +444,9 @@
       "croqui.no-carrinho-texto-quantidade": "#467B5B",
       "croqui.botao-menus-ativo-fundo": "#CBE6D8",
       "croqui.popup-botao-negativo-fundo": "#ACC1BF",
-      "croqui.popup-botao-positivo-fundo": "#69EBC4"
+      "croqui.popup-botao-positivo-fundo": "#69EBC4",
+      "croqui.filtro": "#CBE6D8",
+      "croqui.preco": "#467B5B"
     },
     "croqui-a02": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A85177",
@@ -467,7 +522,8 @@
       "croqui.preco-qtd-ativo-fundo": "#FFF079",
       "croqui.busca": "#D9D6D6",
       "croqui.lista-ativa-ativo-fundo": "#FFF079",
-      "croqui.economia": "#FFF079"
+      "croqui.economia": "#FFF079",
+      "croqui.preco": "#D9D6D6"
     },
     "croqui-n17": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#FDA7DC",
@@ -497,7 +553,8 @@
       "croqui.pra-voce-ativo-fundo": "#19243A",
       "croqui.preco-qtd-inativo-fundo": "#F2FBF8",
       "croqui.preco-qtd-ativo-fundo": "#667704",
-      "croqui.botao-menus-ativo-fundo": "#00685B"
+      "croqui.botao-menus-ativo-fundo": "#00685B",
+      "croqui.preco": "#D0DEE7"
     },
     "croqui-r02": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#603081",
@@ -536,7 +593,9 @@
       "croqui.botao-listas-fundo": "#52CBFF",
       "croqui.preco-qtd-inativo-fundo": "#F5FBFF",
       "croqui.marca-ativo-fundo": "#BDA6FF",
-      "croqui.busca": "#D5F2FE"
+      "croqui.busca": "#D5F2FE",
+      "croqui.preco": "#9EE2FF",
+      "croqui.carrinho-neutro": "#52CBFF"
     },
     "croqui-r04": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A997C8",
@@ -559,7 +618,8 @@
       "croqui.lista-ativa-ativo-fundo": "#C2A1FF",
       "croqui.favoritos-ativo-contorno": "#19243A",
       "croqui.favoritos-inativo-fundo": "#FFF9FC",
-      "croqui.pra-voce-ativo-fundo": "#9943F9"
+      "croqui.pra-voce-ativo-fundo": "#9943F9",
+      "croqui.preco": "#D7DFD9"
     },
     "croqui-r07": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#374D60",
@@ -575,7 +635,8 @@
       "croqui.busca": "#F9FBFD",
       "croqui.preco-qtd-ativo-fundo": "#51C6FE",
       "croqui.pra-voce-ativo-fundo": "#BC9CFF",
-      "croqui.botao-menus-ativo-fundo": "#2F63F9"
+      "croqui.botao-menus-ativo-fundo": "#2F63F9",
+      "croqui.preco": "#FAFBFC"
     },
     "croqui-r08": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#056166",
@@ -603,7 +664,8 @@
       "croqui.lista-ativa-inativo-fundo": "#F4FCFC",
       "croqui.busca": "#D8F4F3",
       "croqui.favoritos-ativo-fundo": "#FFD848",
-      "croqui.marca-ativo-fundo": "#4ED9FF"
+      "croqui.marca-ativo-fundo": "#4ED9FF",
+      "croqui.preco": "#D1F5FD"
     },
     "croqui-r09": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#5E458B",
@@ -626,7 +688,8 @@
       "croqui.lista-ativa-ativo-fundo": "#5E458B",
       "croqui.marca-ativo-fundo": "#5E458B",
       "croqui.ofertas": "#E0CCFF",
-      "croqui.pra-voce-ativo-texto": "#FBF9FF"
+      "croqui.pra-voce-ativo-texto": "#FBF9FF",
+      "croqui.preco": "#FBF7FF"
     },
     "croqui-r10": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#2D5C2D",
@@ -644,7 +707,8 @@
       "croqui.botao-listas-fundo": "#D9F4AC",
       "croqui.lista-ativa-ativo-fundo": "#55DDC9",
       "croqui.popup-botao-unico-fundo": "#F7FBF4",
-      "croqui.favoritos-inativo-fundo": "#D7E6E0"
+      "croqui.favoritos-inativo-fundo": "#D7E6E0",
+      "croqui.preco": "#E4F8CF"
     },
     "croqui-r11": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#923B23",
@@ -673,7 +737,12 @@
       "croqui.pra-voce-inativo-fundo": "#F5D8A6",
       "croqui.preco-qtd-ativo-fundo": "#82255A",
       "croqui.favoritos-ativo-fundo": "#FFE039",
-      "croqui.pra-voce-ativo-fundo": "#FFE039"
+      "croqui.pra-voce-ativo-fundo": "#FFE039",
+      "croqui.preco": "#FFFAEF",
+      "croqui.carrinho-neutro": "#FFC25E",
+      "croqui.carrinho": "#FADE6B",
+      "croqui.no-carrinho": "#FADE6B",
+      "croqui.carrinho-neutro-contorno": "#19243A"
     },
     "croqui-r12": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#6E4D01",
@@ -693,7 +762,11 @@
       "croqui.marca-ativo-contorno": "#273F55",
       "croqui.economia": "#FFF9EE",
       "croqui.favoritos-ativo-fundo": "#B9A370",
-      "croqui.pra-voce-ativo-fundo": "#B9A370"
+      "croqui.pra-voce-ativo-fundo": "#B9A370",
+      "croqui.carrinho": "#FFDA33",
+      "croqui.preco": "#FFEDA5",
+      "croqui.carrinho-neutro": "#FFFFFF",
+      "croqui.no-carrinho": "#FFDA33"
     },
     "croqui-r13": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#92255D",
@@ -711,7 +784,13 @@
       "croqui.economia-contorno": "#D006C4",
       "croqui.pra-voce-ativo-fundo": "#FF86C5",
       "croqui.botao-menus-inativo-fundo": "#FF86C5",
-      "logo.tema.fundo": "#D006C4"
+      "logo.tema.fundo": "#D006C4",
+      "croqui.preco": "#FFC2E2",
+      "croqui.carrinho-neutro-contorno": "#143366",
+      "croqui.carrinho": "#FF86C5",
+      "croqui.no-carrinho": "#FF86C5",
+      "croqui.carrinho-neutro": "#FFFFFF",
+      "croqui.carrinho-contorno": "#D006C4"
     },
     "croqui-r14": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#4E2887",
@@ -730,7 +809,11 @@
       "croqui.preco-qtd-ativo-contorno": "#19243A",
       "croqui.economia": "#B893FF",
       "croqui.favoritos-inativo-fundo": "#B893FF",
-      "croqui.favoritos-ativo-fundo": "#9D35D4"
+      "croqui.favoritos-ativo-fundo": "#9D35D4",
+      "croqui.carrinho": "#9D35D4",
+      "croqui.preco": "#E8D7F5",
+      "croqui.no-carrinho": "#9D35D4",
+      "croqui.carrinho-neutro": "#B893FF"
     },
     "croqui-r15": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#6E3778",
@@ -746,7 +829,8 @@
       "croqui.pra-voce-ativo-fundo": "#5EE6D9",
       "croqui.economia": "#FFDDE8",
       "croqui.marca-ativo-fundo": "#1375C3",
-      "croqui.economia-neutro": "#FFF7FB"
+      "croqui.economia-neutro": "#FFF7FB",
+      "croqui.preco": "#DFDEEC"
     },
     "croqui-r16": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#334778",
@@ -760,7 +844,8 @@
       "croqui.busca": "#F1F5FC",
       "croqui.botao-menus-inativo-fundo": "#BBA0FF",
       "croqui.lista-ativa-ativo-fundo": "#8D2FF9",
-      "croqui.popup-botao-positivo-fundo": "#F1F5FC"
+      "croqui.popup-botao-positivo-fundo": "#F1F5FC",
+      "croqui.preco": "#DFE7F5"
     },
     "croqui-r17": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#2B5545",
@@ -795,7 +880,11 @@
       "croqui.marca-inativo-fundo": "#9E2C05",
       "croqui.economia": "#FFFFFF",
       "croqui.categoria-fundo": "#FFF9EE",
-      "croqui.botao-listas-contorno": "#816904"
+      "croqui.botao-listas-contorno": "#816904",
+      "croqui.no-carrinho": "#9EE847",
+      "croqui.preco": "#E0D1DE",
+      "croqui.carrinho": "#9EE847",
+      "croqui.carrinho-neutro": "#E0D1DE"
     },
     "croqui-r18": {
       "kv.ofertaitem.anchorlayout-box-oferta.mdboxlayout-linha-conteudo.color.rgba.base": "#A57A29",
@@ -810,7 +899,12 @@
       "croqui.preco-qtd-ativo-contorno": "#58370E",
       "croqui.economia-contorno": "#58370E",
       "croqui.favoritos-ativo-contorno": "#FFCE35",
-      "croqui.pra-voce-ativo-contorno": "#FFCE35"
+      "croqui.pra-voce-ativo-contorno": "#FFCE35",
+      "croqui.carrinho-contorno": "#58370E",
+      "croqui.carrinho": "#FFFAE9",
+      "croqui.carrinho-neutro": "#DDDDBF",
+      "croqui.carrinho-neutro-contorno": "#DDDDBF",
+      "croqui.no-carrinho": "#FFFAE9"
     }
   }
 }
